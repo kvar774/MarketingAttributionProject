@@ -1,0 +1,2001 @@
+session_id,customer_id,session_date,channel,campaign,medium,source
+S00001,C0328,2024-09-08,Organic Search,Autumn Sale,cpc,facebook
+S00002,C0072,2024-10-18,Organic Search,Summer Promo,paid,hubspot
+S00003,C0017,2024-09-02,Organic Search,Retargeting,cpc,referralpartner.com
+S00004,C0309,2024-09-02,Referral,Retargeting,paid,hubspot
+S00005,C0113,2024-09-29,Referral,Autumn Sale,organic,facebook
+S00006,C0358,2024-09-28,Social,Autumn Sale,cpc,facebook
+S00007,C0491,2024-10-19,Social,Summer Promo,organic,hubspot
+S00008,C0050,2024-09-23,Social,Autumn Sale,organic,bing
+S00009,C0236,2024-10-05,Organic Search,Newsletter_Sept,organic,referralpartner.com
+S00010,C0151,2024-10-24,Referral,Promo Blast,paid,facebook
+S00011,C0361,2024-09-05,Organic Search,Retargeting,email,google
+S00012,C0438,2024-09-15,Organic Search,Newsletter_Sept,email,hubspot
+S00013,C0326,2024-10-24,Social,FB Awareness,email,mailchimp
+S00014,C0108,2024-10-13,Social,Summer Promo,paid,bing
+S00015,C0088,2024-10-05,Paid Search,FB Awareness,referral,hubspot
+S00016,C0139,2024-10-30,Referral,Retargeting,email,google
+S00017,C0118,2024-10-23,Organic Search,Promo Blast,referral,mailchimp
+S00018,C0034,2024-09-14,Referral,Promo Blast,cpc,bing
+S00019,C0256,2024-09-26,Email,FB Awareness,email,facebook
+S00020,C0127,2024-10-18,Referral,Autumn Sale,paid,hubspot
+S00021,C0460,2024-10-08,Email,Promo Blast,cpc,facebook
+S00022,C0261,2024-10-02,Organic Search,Brand Awareness,organic,facebook
+S00023,C0322,2024-09-11,Email,Summer Promo,referral,hubspot
+S00024,C0306,2024-09-30,Referral,Autumn Sale,paid,google
+S00025,C0349,2024-10-17,Organic Search,Autumn Sale,email,google
+S00026,C0151,2024-09-28,Paid Search,Holiday Deals,organic,bing
+S00027,C0449,2024-10-17,Social,FB Awareness,paid,google
+S00028,C0446,2024-10-11,Social,Retargeting,cpc,mailchimp
+S00029,C0391,2024-09-11,Referral,Brand Awareness,paid,mailchimp
+S00030,C0251,2024-09-02,Organic Search,Promo Blast,email,facebook
+S00031,C0030,2024-09-16,Referral,Summer Promo,organic,bing
+S00032,C0249,2024-10-23,Organic Search,FB Awareness,cpc,bing
+S00033,C0244,2024-10-31,Referral,FB Awareness,email,referralpartner.com
+S00034,C0447,2024-10-09,Email,Retargeting,paid,bing
+S00035,C0354,2024-09-13,Social,Newsletter_Sept,email,hubspot
+S00036,C0461,2024-10-04,Email,Summer Promo,cpc,facebook
+S00037,C0033,2024-09-22,Organic Search,Retargeting,paid,facebook
+S00038,C0004,2024-09-05,Organic Search,Retargeting,organic,google
+S00039,C0441,2024-09-22,Organic Search,Retargeting,email,bing
+S00040,C0249,2024-09-14,Referral,FB Awareness,paid,referralpartner.com
+S00041,C0243,2024-09-16,Email,Newsletter_Sept,cpc,google
+S00042,C0050,2024-10-13,Email,Promo Blast,referral,hubspot
+S00043,C0240,2024-10-26,Organic Search,Summer Promo,organic,hubspot
+S00044,C0373,2024-09-22,Organic Search,Retargeting,cpc,facebook
+S00045,C0275,2024-09-29,Paid Search,Newsletter_Sept,cpc,mailchimp
+S00046,C0237,2024-09-16,Organic Search,Holiday Deals,paid,google
+S00047,C0026,2024-10-12,Referral,Brand Awareness,organic,facebook
+S00048,C0086,2024-09-27,Email,Holiday Deals,cpc,hubspot
+S00049,C0463,2024-09-04,Paid Search,Newsletter_Sept,organic,hubspot
+S00050,C0136,2024-10-30,Email,Autumn Sale,referral,bing
+S00051,C0491,2024-10-17,Referral,Holiday Deals,cpc,facebook
+S00052,C0152,2024-09-14,Organic Search,Brand Awareness,email,google
+S00053,C0026,2024-10-08,Email,FB Awareness,organic,referralpartner.com
+S00054,C0042,2024-10-25,Paid Search,Summer Promo,paid,google
+S00055,C0346,2024-10-26,Paid Search,Newsletter_Sept,organic,referralpartner.com
+S00056,C0127,2024-10-08,Referral,Brand Awareness,paid,google
+S00057,C0215,2024-10-13,Referral,Promo Blast,email,facebook
+S00058,C0343,2024-10-16,Social,Retargeting,email,hubspot
+S00059,C0068,2024-10-13,Social,Holiday Deals,email,google
+S00060,C0005,2024-09-30,Referral,Summer Promo,organic,referralpartner.com
+S00061,C0110,2024-10-03,Social,FB Awareness,email,google
+S00062,C0451,2024-09-16,Social,Autumn Sale,cpc,hubspot
+S00063,C0427,2024-10-05,Social,Brand Awareness,paid,mailchimp
+S00064,C0478,2024-10-13,Organic Search,FB Awareness,email,google
+S00065,C0456,2024-09-07,Referral,FB Awareness,email,mailchimp
+S00066,C0310,2024-09-14,Social,Retargeting,email,referralpartner.com
+S00067,C0251,2024-09-17,Organic Search,Summer Promo,referral,mailchimp
+S00068,C0023,2024-09-01,Social,FB Awareness,email,facebook
+S00069,C0380,2024-09-29,Referral,Newsletter_Sept,paid,google
+S00070,C0058,2024-09-05,Paid Search,Brand Awareness,email,referralpartner.com
+S00071,C0283,2024-09-10,Email,FB Awareness,organic,mailchimp
+S00072,C0187,2024-10-28,Organic Search,Promo Blast,cpc,bing
+S00073,C0128,2024-10-13,Organic Search,Promo Blast,paid,hubspot
+S00074,C0499,2024-10-10,Paid Search,Retargeting,cpc,facebook
+S00075,C0452,2024-09-27,Organic Search,FB Awareness,email,hubspot
+S00076,C0411,2024-10-13,Paid Search,Autumn Sale,cpc,bing
+S00077,C0056,2024-09-25,Organic Search,Holiday Deals,cpc,facebook
+S00078,C0419,2024-10-29,Email,Promo Blast,email,facebook
+S00079,C0115,2024-09-02,Paid Search,Newsletter_Sept,email,mailchimp
+S00080,C0443,2024-09-05,Social,Promo Blast,paid,hubspot
+S00081,C0348,2024-10-24,Referral,Promo Blast,organic,google
+S00082,C0450,2024-09-17,Paid Search,Autumn Sale,organic,google
+S00083,C0306,2024-09-28,Social,Promo Blast,referral,referralpartner.com
+S00084,C0262,2024-09-08,Email,Retargeting,email,google
+S00085,C0363,2024-09-28,Organic Search,Retargeting,email,hubspot
+S00086,C0036,2024-10-31,Social,Promo Blast,organic,bing
+S00087,C0461,2024-09-20,Referral,Autumn Sale,referral,mailchimp
+S00088,C0207,2024-10-15,Social,FB Awareness,cpc,hubspot
+S00089,C0341,2024-10-31,Email,FB Awareness,paid,referralpartner.com
+S00090,C0155,2024-09-26,Referral,Brand Awareness,email,mailchimp
+S00091,C0108,2024-09-28,Referral,Promo Blast,referral,hubspot
+S00092,C0227,2024-10-14,Paid Search,Holiday Deals,cpc,bing
+S00093,C0044,2024-09-19,Referral,Promo Blast,organic,facebook
+S00094,C0345,2024-09-20,Paid Search,Retargeting,cpc,google
+S00095,C0024,2024-09-16,Email,Summer Promo,referral,hubspot
+S00096,C0454,2024-10-11,Referral,Retargeting,referral,hubspot
+S00097,C0205,2024-09-16,Paid Search,Brand Awareness,organic,hubspot
+S00098,C0113,2024-09-12,Referral,Holiday Deals,organic,referralpartner.com
+S00099,C0128,2024-10-29,Organic Search,Holiday Deals,cpc,hubspot
+S00100,C0342,2024-10-04,Referral,Promo Blast,referral,referralpartner.com
+S00101,C0418,2024-10-17,Referral,Newsletter_Sept,paid,hubspot
+S00102,C0460,2024-09-11,Email,Holiday Deals,email,facebook
+S00103,C0431,2024-10-11,Social,Holiday Deals,cpc,mailchimp
+S00104,C0226,2024-09-05,Social,Retargeting,email,mailchimp
+S00105,C0164,2024-10-28,Referral,Summer Promo,cpc,facebook
+S00106,C0119,2024-09-25,Paid Search,Retargeting,organic,hubspot
+S00107,C0209,2024-09-22,Referral,Holiday Deals,referral,google
+S00108,C0106,2024-10-24,Email,Newsletter_Sept,paid,bing
+S00109,C0011,2024-10-25,Referral,Newsletter_Sept,referral,google
+S00110,C0483,2024-09-23,Social,Newsletter_Sept,referral,referralpartner.com
+S00111,C0383,2024-10-18,Referral,Retargeting,referral,facebook
+S00112,C0140,2024-09-28,Email,Brand Awareness,referral,mailchimp
+S00113,C0343,2024-10-14,Email,FB Awareness,referral,facebook
+S00114,C0319,2024-10-05,Organic Search,Newsletter_Sept,paid,referralpartner.com
+S00115,C0340,2024-09-02,Organic Search,Newsletter_Sept,cpc,hubspot
+S00116,C0094,2024-09-04,Social,Newsletter_Sept,email,facebook
+S00117,C0233,2024-09-21,Social,Newsletter_Sept,email,hubspot
+S00118,C0130,2024-10-24,Organic Search,Holiday Deals,organic,bing
+S00119,C0277,2024-09-04,Social,Retargeting,organic,bing
+S00120,C0021,2024-10-19,Organic Search,Retargeting,cpc,google
+S00121,C0319,2024-09-10,Paid Search,FB Awareness,referral,bing
+S00122,C0059,2024-10-07,Paid Search,Holiday Deals,email,mailchimp
+S00123,C0086,2024-10-09,Referral,Summer Promo,cpc,mailchimp
+S00124,C0056,2024-10-08,Organic Search,Autumn Sale,paid,bing
+S00125,C0465,2024-09-25,Email,Retargeting,organic,referralpartner.com
+S00126,C0354,2024-10-24,Paid Search,Summer Promo,email,bing
+S00127,C0308,2024-10-22,Organic Search,Brand Awareness,email,referralpartner.com
+S00128,C0220,2024-10-13,Social,Summer Promo,paid,bing
+S00129,C0175,2024-09-01,Email,Holiday Deals,organic,hubspot
+S00130,C0492,2024-09-24,Email,FB Awareness,referral,facebook
+S00131,C0376,2024-10-04,Social,Holiday Deals,referral,hubspot
+S00132,C0423,2024-10-17,Referral,Autumn Sale,email,facebook
+S00133,C0426,2024-10-30,Organic Search,Autumn Sale,referral,facebook
+S00134,C0385,2024-09-30,Referral,Newsletter_Sept,email,google
+S00135,C0254,2024-10-25,Social,FB Awareness,referral,facebook
+S00136,C0182,2024-10-22,Social,Promo Blast,email,referralpartner.com
+S00137,C0360,2024-10-27,Social,Brand Awareness,paid,facebook
+S00138,C0044,2024-09-16,Email,Holiday Deals,paid,facebook
+S00139,C0354,2024-10-01,Email,Holiday Deals,organic,google
+S00140,C0151,2024-09-15,Email,Retargeting,email,bing
+S00141,C0298,2024-09-24,Email,Promo Blast,referral,bing
+S00142,C0282,2024-09-22,Social,Holiday Deals,email,mailchimp
+S00143,C0129,2024-09-15,Organic Search,Retargeting,email,google
+S00144,C0381,2024-10-05,Paid Search,Retargeting,cpc,bing
+S00145,C0248,2024-09-18,Referral,Autumn Sale,organic,facebook
+S00146,C0152,2024-09-15,Social,FB Awareness,email,google
+S00147,C0363,2024-10-05,Paid Search,Autumn Sale,organic,google
+S00148,C0284,2024-09-19,Paid Search,Holiday Deals,organic,google
+S00149,C0294,2024-09-19,Email,Holiday Deals,referral,mailchimp
+S00150,C0095,2024-09-04,Social,Holiday Deals,organic,google
+S00151,C0206,2024-10-02,Organic Search,Brand Awareness,cpc,facebook
+S00152,C0416,2024-10-07,Social,Summer Promo,cpc,google
+S00153,C0286,2024-10-19,Email,Retargeting,paid,hubspot
+S00154,C0231,2024-10-29,Email,Autumn Sale,paid,hubspot
+S00155,C0157,2024-10-07,Referral,Brand Awareness,paid,bing
+S00156,C0051,2024-10-31,Paid Search,Retargeting,email,bing
+S00157,C0042,2024-09-11,Paid Search,FB Awareness,paid,google
+S00158,C0081,2024-09-01,Email,Holiday Deals,paid,hubspot
+S00159,C0150,2024-09-03,Paid Search,Autumn Sale,email,bing
+S00160,C0441,2024-09-30,Organic Search,Retargeting,email,bing
+S00161,C0302,2024-10-13,Paid Search,Newsletter_Sept,organic,referralpartner.com
+S00162,C0116,2024-10-12,Paid Search,Autumn Sale,cpc,google
+S00163,C0031,2024-09-11,Social,Autumn Sale,referral,google
+S00164,C0240,2024-10-15,Social,Newsletter_Sept,email,referralpartner.com
+S00165,C0277,2024-10-02,Email,Summer Promo,paid,google
+S00166,C0456,2024-09-28,Social,Autumn Sale,organic,google
+S00167,C0118,2024-10-14,Referral,Brand Awareness,email,referralpartner.com
+S00168,C0021,2024-10-19,Paid Search,Holiday Deals,paid,bing
+S00169,C0227,2024-10-29,Social,FB Awareness,paid,hubspot
+S00170,C0326,2024-10-23,Email,Summer Promo,referral,mailchimp
+S00171,C0210,2024-09-22,Social,Summer Promo,cpc,mailchimp
+S00172,C0211,2024-10-15,Email,Autumn Sale,referral,referralpartner.com
+S00173,C0019,2024-09-30,Organic Search,Promo Blast,email,mailchimp
+S00174,C0060,2024-10-20,Email,Brand Awareness,paid,hubspot
+S00175,C0212,2024-09-04,Paid Search,Promo Blast,paid,hubspot
+S00176,C0321,2024-09-29,Organic Search,Retargeting,email,referralpartner.com
+S00177,C0068,2024-10-30,Social,Holiday Deals,referral,google
+S00178,C0015,2024-10-11,Referral,Retargeting,cpc,mailchimp
+S00179,C0283,2024-09-01,Referral,Newsletter_Sept,organic,facebook
+S00180,C0431,2024-10-29,Organic Search,Holiday Deals,organic,bing
+S00181,C0427,2024-09-10,Email,Autumn Sale,paid,bing
+S00182,C0140,2024-09-27,Email,Holiday Deals,cpc,hubspot
+S00183,C0283,2024-09-10,Email,Retargeting,paid,referralpartner.com
+S00184,C0383,2024-10-27,Paid Search,Summer Promo,email,hubspot
+S00185,C0175,2024-10-30,Referral,Autumn Sale,organic,mailchimp
+S00186,C0372,2024-09-20,Referral,Holiday Deals,cpc,hubspot
+S00187,C0276,2024-10-01,Social,Promo Blast,paid,referralpartner.com
+S00188,C0194,2024-09-30,Social,Retargeting,cpc,referralpartner.com
+S00189,C0197,2024-09-15,Email,Brand Awareness,email,bing
+S00190,C0243,2024-10-16,Email,Newsletter_Sept,cpc,hubspot
+S00191,C0494,2024-09-03,Paid Search,Promo Blast,organic,hubspot
+S00192,C0052,2024-10-04,Email,Brand Awareness,cpc,hubspot
+S00193,C0446,2024-10-12,Paid Search,Summer Promo,referral,mailchimp
+S00194,C0174,2024-10-10,Email,Summer Promo,email,bing
+S00195,C0440,2024-10-05,Email,Promo Blast,referral,referralpartner.com
+S00196,C0019,2024-10-10,Organic Search,Retargeting,email,facebook
+S00197,C0383,2024-09-06,Email,Summer Promo,organic,hubspot
+S00198,C0086,2024-10-15,Social,Brand Awareness,organic,mailchimp
+S00199,C0408,2024-09-04,Social,Promo Blast,email,hubspot
+S00200,C0075,2024-09-16,Referral,Newsletter_Sept,paid,bing
+S00201,C0406,2024-09-12,Paid Search,FB Awareness,organic,referralpartner.com
+S00202,C0446,2024-09-25,Referral,Retargeting,referral,referralpartner.com
+S00203,C0074,2024-09-15,Email,Autumn Sale,referral,mailchimp
+S00204,C0342,2024-09-01,Email,Autumn Sale,paid,facebook
+S00205,C0038,2024-09-29,Social,Autumn Sale,referral,bing
+S00206,C0129,2024-09-30,Social,Retargeting,referral,hubspot
+S00207,C0055,2024-09-16,Email,Promo Blast,paid,mailchimp
+S00208,C0359,2024-09-19,Organic Search,Newsletter_Sept,email,google
+S00209,C0290,2024-10-26,Organic Search,Holiday Deals,email,facebook
+S00210,C0311,2024-10-22,Social,Retargeting,cpc,referralpartner.com
+S00211,C0129,2024-10-14,Paid Search,Summer Promo,organic,mailchimp
+S00212,C0404,2024-09-29,Organic Search,Promo Blast,cpc,google
+S00213,C0466,2024-09-19,Social,Newsletter_Sept,cpc,facebook
+S00214,C0068,2024-10-21,Referral,Promo Blast,paid,referralpartner.com
+S00215,C0468,2024-09-18,Paid Search,Autumn Sale,referral,mailchimp
+S00216,C0383,2024-10-26,Social,Summer Promo,referral,google
+S00217,C0073,2024-10-19,Paid Search,Newsletter_Sept,paid,mailchimp
+S00218,C0047,2024-10-21,Email,Brand Awareness,email,referralpartner.com
+S00219,C0064,2024-09-30,Social,Autumn Sale,paid,hubspot
+S00220,C0422,2024-10-11,Social,Summer Promo,cpc,hubspot
+S00221,C0013,2024-10-10,Referral,Promo Blast,paid,facebook
+S00222,C0332,2024-09-05,Email,Autumn Sale,referral,google
+S00223,C0072,2024-09-03,Organic Search,Autumn Sale,referral,google
+S00224,C0050,2024-09-16,Referral,FB Awareness,referral,hubspot
+S00225,C0190,2024-10-13,Referral,Newsletter_Sept,paid,bing
+S00226,C0373,2024-09-10,Email,Summer Promo,referral,referralpartner.com
+S00227,C0209,2024-10-31,Social,Brand Awareness,email,facebook
+S00228,C0228,2024-09-29,Paid Search,Promo Blast,organic,bing
+S00229,C0189,2024-10-05,Social,Brand Awareness,referral,mailchimp
+S00230,C0098,2024-09-08,Email,Summer Promo,cpc,bing
+S00231,C0328,2024-10-09,Organic Search,Brand Awareness,email,facebook
+S00232,C0065,2024-10-21,Referral,Retargeting,organic,referralpartner.com
+S00233,C0107,2024-10-08,Paid Search,Retargeting,email,facebook
+S00234,C0404,2024-10-28,Referral,Brand Awareness,email,facebook
+S00235,C0067,2024-10-05,Social,FB Awareness,organic,bing
+S00236,C0444,2024-09-02,Paid Search,Brand Awareness,email,facebook
+S00237,C0302,2024-09-21,Organic Search,FB Awareness,email,google
+S00238,C0065,2024-10-18,Email,Summer Promo,organic,hubspot
+S00239,C0230,2024-10-20,Social,Summer Promo,referral,referralpartner.com
+S00240,C0114,2024-10-31,Referral,Brand Awareness,paid,mailchimp
+S00241,C0235,2024-10-12,Organic Search,Brand Awareness,referral,hubspot
+S00242,C0219,2024-10-14,Organic Search,Holiday Deals,referral,google
+S00243,C0461,2024-09-06,Social,FB Awareness,organic,facebook
+S00244,C0141,2024-10-10,Referral,Promo Blast,referral,referralpartner.com
+S00245,C0272,2024-09-19,Email,Newsletter_Sept,organic,bing
+S00246,C0059,2024-10-25,Referral,Retargeting,referral,hubspot
+S00247,C0455,2024-09-15,Email,Promo Blast,referral,hubspot
+S00248,C0213,2024-10-17,Organic Search,Promo Blast,referral,mailchimp
+S00249,C0341,2024-09-17,Social,FB Awareness,referral,google
+S00250,C0047,2024-10-24,Organic Search,Summer Promo,referral,google
+S00251,C0382,2024-10-18,Social,FB Awareness,paid,google
+S00252,C0301,2024-10-06,Referral,Promo Blast,organic,hubspot
+S00253,C0182,2024-10-26,Email,Brand Awareness,email,referralpartner.com
+S00254,C0160,2024-09-23,Organic Search,Retargeting,cpc,bing
+S00255,C0247,2024-09-15,Organic Search,Promo Blast,paid,mailchimp
+S00256,C0059,2024-10-19,Social,Retargeting,referral,referralpartner.com
+S00257,C0499,2024-10-20,Referral,Brand Awareness,paid,bing
+S00258,C0425,2024-10-15,Social,Brand Awareness,cpc,mailchimp
+S00259,C0360,2024-10-19,Social,Promo Blast,email,google
+S00260,C0093,2024-10-26,Paid Search,Newsletter_Sept,organic,facebook
+S00261,C0380,2024-10-11,Organic Search,Summer Promo,paid,facebook
+S00262,C0193,2024-09-27,Email,Promo Blast,cpc,mailchimp
+S00263,C0160,2024-10-17,Social,Summer Promo,organic,facebook
+S00264,C0081,2024-10-19,Referral,Brand Awareness,organic,mailchimp
+S00265,C0227,2024-10-13,Email,Holiday Deals,paid,hubspot
+S00266,C0213,2024-09-18,Paid Search,Summer Promo,email,hubspot
+S00267,C0057,2024-09-19,Referral,Holiday Deals,paid,bing
+S00268,C0158,2024-09-03,Paid Search,Newsletter_Sept,paid,google
+S00269,C0004,2024-09-14,Social,Retargeting,cpc,mailchimp
+S00270,C0149,2024-09-21,Organic Search,Brand Awareness,referral,bing
+S00271,C0221,2024-09-12,Paid Search,Newsletter_Sept,paid,bing
+S00272,C0118,2024-10-03,Referral,Promo Blast,organic,hubspot
+S00273,C0442,2024-10-18,Organic Search,Newsletter_Sept,organic,hubspot
+S00274,C0472,2024-09-05,Social,Newsletter_Sept,paid,hubspot
+S00275,C0364,2024-10-11,Email,Autumn Sale,organic,hubspot
+S00276,C0011,2024-09-21,Paid Search,Holiday Deals,email,google
+S00277,C0224,2024-10-25,Organic Search,Retargeting,referral,referralpartner.com
+S00278,C0206,2024-10-04,Organic Search,Newsletter_Sept,email,bing
+S00279,C0174,2024-09-15,Social,FB Awareness,organic,referralpartner.com
+S00280,C0325,2024-09-08,Referral,Retargeting,email,mailchimp
+S00281,C0373,2024-10-23,Paid Search,Retargeting,organic,facebook
+S00282,C0132,2024-09-13,Paid Search,FB Awareness,organic,facebook
+S00283,C0488,2024-10-20,Email,Holiday Deals,paid,referralpartner.com
+S00284,C0230,2024-10-14,Referral,Promo Blast,email,facebook
+S00285,C0226,2024-09-05,Email,Holiday Deals,email,mailchimp
+S00286,C0303,2024-09-04,Social,Summer Promo,email,hubspot
+S00287,C0232,2024-09-03,Organic Search,Promo Blast,email,google
+S00288,C0331,2024-10-26,Organic Search,Newsletter_Sept,referral,referralpartner.com
+S00289,C0284,2024-10-21,Organic Search,Holiday Deals,paid,bing
+S00290,C0097,2024-09-21,Referral,Holiday Deals,paid,facebook
+S00291,C0491,2024-09-04,Email,Summer Promo,email,bing
+S00292,C0044,2024-10-03,Paid Search,Brand Awareness,cpc,bing
+S00293,C0225,2024-09-29,Referral,FB Awareness,email,mailchimp
+S00294,C0470,2024-09-19,Email,Newsletter_Sept,email,bing
+S00295,C0307,2024-09-04,Social,Summer Promo,email,google
+S00296,C0286,2024-10-14,Email,Autumn Sale,email,bing
+S00297,C0437,2024-10-13,Referral,FB Awareness,email,google
+S00298,C0299,2024-10-13,Paid Search,Promo Blast,email,bing
+S00299,C0358,2024-10-13,Email,FB Awareness,paid,bing
+S00300,C0481,2024-09-06,Social,Newsletter_Sept,email,facebook
+S00301,C0344,2024-10-15,Referral,Summer Promo,referral,referralpartner.com
+S00302,C0186,2024-09-02,Social,Autumn Sale,cpc,facebook
+S00303,C0175,2024-10-31,Email,Retargeting,cpc,facebook
+S00304,C0080,2024-09-05,Social,Summer Promo,paid,referralpartner.com
+S00305,C0428,2024-10-18,Referral,Brand Awareness,email,referralpartner.com
+S00306,C0068,2024-10-09,Email,FB Awareness,cpc,facebook
+S00307,C0426,2024-10-15,Referral,FB Awareness,referral,google
+S00308,C0211,2024-09-24,Paid Search,Holiday Deals,paid,mailchimp
+S00309,C0386,2024-10-18,Email,Retargeting,paid,facebook
+S00310,C0159,2024-10-22,Email,Retargeting,email,bing
+S00311,C0485,2024-10-07,Email,Holiday Deals,email,hubspot
+S00312,C0258,2024-10-04,Email,FB Awareness,cpc,referralpartner.com
+S00313,C0071,2024-10-26,Social,Brand Awareness,referral,mailchimp
+S00314,C0284,2024-10-30,Organic Search,Summer Promo,email,google
+S00315,C0391,2024-09-11,Social,Holiday Deals,paid,facebook
+S00316,C0426,2024-09-28,Organic Search,Retargeting,referral,mailchimp
+S00317,C0477,2024-09-02,Email,Brand Awareness,referral,referralpartner.com
+S00318,C0192,2024-09-16,Email,Summer Promo,email,facebook
+S00319,C0015,2024-09-21,Organic Search,Promo Blast,cpc,facebook
+S00320,C0020,2024-09-19,Email,FB Awareness,referral,hubspot
+S00321,C0316,2024-09-01,Organic Search,Brand Awareness,email,facebook
+S00322,C0428,2024-09-10,Referral,Newsletter_Sept,organic,mailchimp
+S00323,C0122,2024-09-20,Organic Search,Brand Awareness,cpc,hubspot
+S00324,C0328,2024-10-21,Referral,Holiday Deals,organic,google
+S00325,C0429,2024-10-28,Email,Brand Awareness,paid,referralpartner.com
+S00326,C0124,2024-10-16,Paid Search,Autumn Sale,referral,google
+S00327,C0315,2024-09-23,Paid Search,Newsletter_Sept,cpc,bing
+S00328,C0343,2024-09-06,Referral,Promo Blast,organic,referralpartner.com
+S00329,C0279,2024-10-03,Referral,Brand Awareness,referral,hubspot
+S00330,C0023,2024-10-11,Email,Promo Blast,email,bing
+S00331,C0009,2024-09-23,Organic Search,Promo Blast,cpc,bing
+S00332,C0337,2024-10-11,Organic Search,Promo Blast,cpc,google
+S00333,C0181,2024-10-05,Social,FB Awareness,referral,bing
+S00334,C0246,2024-10-11,Paid Search,FB Awareness,organic,bing
+S00335,C0398,2024-10-31,Email,Brand Awareness,email,facebook
+S00336,C0023,2024-10-21,Paid Search,Brand Awareness,email,mailchimp
+S00337,C0264,2024-09-26,Referral,Holiday Deals,email,google
+S00338,C0386,2024-10-12,Paid Search,Autumn Sale,email,google
+S00339,C0444,2024-10-12,Social,Autumn Sale,organic,mailchimp
+S00340,C0224,2024-10-27,Email,Holiday Deals,referral,mailchimp
+S00341,C0499,2024-09-12,Email,Holiday Deals,email,referralpartner.com
+S00342,C0137,2024-10-22,Organic Search,Newsletter_Sept,organic,hubspot
+S00343,C0309,2024-10-23,Paid Search,Autumn Sale,email,google
+S00344,C0041,2024-09-21,Social,Autumn Sale,referral,referralpartner.com
+S00345,C0368,2024-09-28,Paid Search,Holiday Deals,email,hubspot
+S00346,C0022,2024-10-17,Social,Newsletter_Sept,email,bing
+S00347,C0406,2024-10-31,Organic Search,Summer Promo,referral,mailchimp
+S00348,C0263,2024-10-22,Paid Search,Brand Awareness,cpc,referralpartner.com
+S00349,C0348,2024-10-21,Email,Brand Awareness,cpc,google
+S00350,C0121,2024-10-20,Social,Promo Blast,referral,referralpartner.com
+S00351,C0017,2024-10-09,Paid Search,Holiday Deals,email,mailchimp
+S00352,C0228,2024-10-19,Organic Search,FB Awareness,paid,mailchimp
+S00353,C0204,2024-09-21,Social,Retargeting,organic,google
+S00354,C0377,2024-09-12,Email,Newsletter_Sept,paid,google
+S00355,C0135,2024-10-20,Social,Holiday Deals,cpc,referralpartner.com
+S00356,C0147,2024-10-15,Email,Retargeting,organic,facebook
+S00357,C0437,2024-09-05,Email,FB Awareness,referral,google
+S00358,C0415,2024-10-14,Social,Promo Blast,organic,referralpartner.com
+S00359,C0278,2024-09-19,Social,FB Awareness,cpc,mailchimp
+S00360,C0261,2024-09-15,Organic Search,Retargeting,cpc,facebook
+S00361,C0405,2024-10-02,Organic Search,Promo Blast,paid,referralpartner.com
+S00362,C0189,2024-09-30,Referral,FB Awareness,paid,google
+S00363,C0034,2024-09-20,Email,Holiday Deals,paid,hubspot
+S00364,C0394,2024-09-27,Referral,Summer Promo,cpc,mailchimp
+S00365,C0329,2024-09-05,Email,Holiday Deals,paid,mailchimp
+S00366,C0066,2024-10-27,Referral,FB Awareness,cpc,hubspot
+S00367,C0258,2024-10-29,Organic Search,Summer Promo,paid,facebook
+S00368,C0156,2024-09-11,Paid Search,Promo Blast,cpc,mailchimp
+S00369,C0486,2024-10-31,Referral,Autumn Sale,organic,mailchimp
+S00370,C0101,2024-10-11,Referral,Autumn Sale,cpc,bing
+S00371,C0156,2024-10-10,Referral,Summer Promo,paid,bing
+S00372,C0087,2024-10-08,Referral,FB Awareness,cpc,bing
+S00373,C0320,2024-10-17,Referral,Promo Blast,paid,google
+S00374,C0423,2024-10-26,Organic Search,Summer Promo,organic,bing
+S00375,C0395,2024-10-07,Social,Retargeting,paid,hubspot
+S00376,C0317,2024-10-11,Organic Search,Holiday Deals,paid,mailchimp
+S00377,C0329,2024-09-20,Email,Retargeting,referral,mailchimp
+S00378,C0233,2024-09-05,Organic Search,FB Awareness,referral,hubspot
+S00379,C0248,2024-09-30,Paid Search,Promo Blast,paid,facebook
+S00380,C0161,2024-10-26,Social,Promo Blast,referral,facebook
+S00381,C0390,2024-09-24,Referral,Summer Promo,email,facebook
+S00382,C0239,2024-09-08,Social,Holiday Deals,cpc,facebook
+S00383,C0050,2024-09-04,Social,Newsletter_Sept,paid,hubspot
+S00384,C0128,2024-10-26,Paid Search,Promo Blast,paid,bing
+S00385,C0161,2024-09-13,Paid Search,Holiday Deals,paid,hubspot
+S00386,C0256,2024-10-27,Social,Holiday Deals,organic,google
+S00387,C0484,2024-09-26,Referral,Holiday Deals,cpc,facebook
+S00388,C0299,2024-09-23,Organic Search,Brand Awareness,email,hubspot
+S00389,C0306,2024-10-27,Email,Autumn Sale,paid,google
+S00390,C0434,2024-09-07,Email,FB Awareness,email,bing
+S00391,C0188,2024-10-19,Email,Promo Blast,organic,hubspot
+S00392,C0027,2024-10-07,Referral,Retargeting,email,referralpartner.com
+S00393,C0148,2024-09-05,Email,Holiday Deals,paid,mailchimp
+S00394,C0423,2024-10-10,Referral,Summer Promo,cpc,google
+S00395,C0202,2024-09-24,Social,Promo Blast,cpc,facebook
+S00396,C0309,2024-10-03,Email,Brand Awareness,organic,google
+S00397,C0071,2024-10-16,Social,Holiday Deals,paid,hubspot
+S00398,C0077,2024-10-09,Referral,FB Awareness,email,referralpartner.com
+S00399,C0164,2024-09-11,Email,Autumn Sale,paid,mailchimp
+S00400,C0260,2024-10-24,Referral,Holiday Deals,paid,mailchimp
+S00401,C0244,2024-10-23,Organic Search,Promo Blast,email,bing
+S00402,C0057,2024-09-27,Referral,Autumn Sale,organic,referralpartner.com
+S00403,C0243,2024-09-17,Referral,Retargeting,organic,referralpartner.com
+S00404,C0246,2024-09-11,Referral,Newsletter_Sept,cpc,bing
+S00405,C0125,2024-09-03,Referral,Summer Promo,cpc,google
+S00406,C0226,2024-09-21,Email,FB Awareness,referral,bing
+S00407,C0105,2024-09-27,Referral,Holiday Deals,organic,bing
+S00408,C0071,2024-10-04,Paid Search,Promo Blast,referral,referralpartner.com
+S00409,C0193,2024-09-21,Paid Search,Holiday Deals,paid,mailchimp
+S00410,C0280,2024-09-23,Social,Holiday Deals,cpc,facebook
+S00411,C0143,2024-10-06,Social,Retargeting,email,mailchimp
+S00412,C0361,2024-09-14,Email,Promo Blast,referral,mailchimp
+S00413,C0287,2024-10-30,Social,Autumn Sale,organic,referralpartner.com
+S00414,C0347,2024-10-05,Email,Newsletter_Sept,email,facebook
+S00415,C0149,2024-09-03,Social,Summer Promo,email,hubspot
+S00416,C0336,2024-09-17,Email,Retargeting,cpc,referralpartner.com
+S00417,C0139,2024-10-30,Referral,Autumn Sale,cpc,google
+S00418,C0316,2024-10-18,Referral,Retargeting,cpc,google
+S00419,C0343,2024-10-28,Referral,Retargeting,cpc,google
+S00420,C0052,2024-09-27,Social,Holiday Deals,organic,bing
+S00421,C0395,2024-09-09,Organic Search,FB Awareness,referral,bing
+S00422,C0479,2024-10-27,Email,Holiday Deals,cpc,mailchimp
+S00423,C0165,2024-09-19,Organic Search,Summer Promo,paid,facebook
+S00424,C0274,2024-10-18,Organic Search,FB Awareness,referral,facebook
+S00425,C0479,2024-10-29,Organic Search,Newsletter_Sept,referral,facebook
+S00426,C0480,2024-10-18,Social,Brand Awareness,organic,mailchimp
+S00427,C0291,2024-10-09,Organic Search,Promo Blast,email,hubspot
+S00428,C0329,2024-10-05,Referral,Holiday Deals,cpc,referralpartner.com
+S00429,C0240,2024-09-18,Paid Search,Summer Promo,email,facebook
+S00430,C0375,2024-09-30,Social,FB Awareness,organic,bing
+S00431,C0173,2024-10-21,Social,Retargeting,cpc,referralpartner.com
+S00432,C0439,2024-10-11,Email,Newsletter_Sept,paid,mailchimp
+S00433,C0045,2024-09-26,Organic Search,FB Awareness,cpc,hubspot
+S00434,C0166,2024-10-30,Paid Search,Brand Awareness,email,hubspot
+S00435,C0121,2024-09-29,Social,Promo Blast,email,referralpartner.com
+S00436,C0371,2024-10-07,Organic Search,Autumn Sale,email,bing
+S00437,C0121,2024-09-04,Organic Search,Holiday Deals,email,facebook
+S00438,C0208,2024-10-14,Referral,Autumn Sale,organic,bing
+S00439,C0470,2024-10-31,Social,Promo Blast,paid,facebook
+S00440,C0113,2024-09-09,Email,FB Awareness,referral,bing
+S00441,C0311,2024-09-24,Email,Holiday Deals,paid,bing
+S00442,C0423,2024-09-14,Paid Search,Summer Promo,paid,hubspot
+S00443,C0271,2024-10-16,Social,Summer Promo,paid,google
+S00444,C0032,2024-10-24,Referral,Retargeting,paid,referralpartner.com
+S00445,C0077,2024-09-11,Social,Holiday Deals,organic,bing
+S00446,C0106,2024-10-16,Referral,Holiday Deals,organic,referralpartner.com
+S00447,C0229,2024-10-22,Organic Search,Holiday Deals,cpc,referralpartner.com
+S00448,C0213,2024-09-30,Referral,Brand Awareness,paid,hubspot
+S00449,C0345,2024-10-22,Social,Brand Awareness,referral,mailchimp
+S00450,C0419,2024-09-01,Paid Search,Summer Promo,organic,hubspot
+S00451,C0177,2024-10-15,Organic Search,Brand Awareness,organic,hubspot
+S00452,C0017,2024-09-19,Email,FB Awareness,cpc,bing
+S00453,C0374,2024-10-12,Email,Promo Blast,referral,hubspot
+S00454,C0446,2024-10-29,Email,Newsletter_Sept,organic,bing
+S00455,C0494,2024-10-13,Referral,FB Awareness,email,google
+S00456,C0092,2024-10-05,Email,FB Awareness,cpc,google
+S00457,C0388,2024-09-02,Social,Holiday Deals,paid,hubspot
+S00458,C0273,2024-09-25,Paid Search,Retargeting,referral,mailchimp
+S00459,C0080,2024-09-18,Paid Search,Summer Promo,organic,bing
+S00460,C0215,2024-10-10,Organic Search,Retargeting,cpc,google
+S00461,C0052,2024-10-09,Organic Search,Holiday Deals,paid,bing
+S00462,C0361,2024-10-26,Organic Search,Retargeting,organic,hubspot
+S00463,C0225,2024-09-15,Referral,Retargeting,organic,facebook
+S00464,C0258,2024-09-19,Paid Search,Promo Blast,paid,referralpartner.com
+S00465,C0396,2024-10-14,Social,Retargeting,email,facebook
+S00466,C0339,2024-10-04,Paid Search,Newsletter_Sept,email,mailchimp
+S00467,C0032,2024-10-06,Referral,FB Awareness,referral,referralpartner.com
+S00468,C0254,2024-09-04,Social,Newsletter_Sept,paid,mailchimp
+S00469,C0357,2024-09-27,Email,FB Awareness,email,hubspot
+S00470,C0095,2024-10-19,Referral,Holiday Deals,cpc,facebook
+S00471,C0154,2024-10-25,Paid Search,Holiday Deals,organic,referralpartner.com
+S00472,C0212,2024-09-27,Referral,FB Awareness,referral,facebook
+S00473,C0131,2024-09-14,Social,Summer Promo,referral,mailchimp
+S00474,C0048,2024-10-05,Paid Search,Brand Awareness,email,hubspot
+S00475,C0345,2024-10-09,Referral,Brand Awareness,organic,facebook
+S00476,C0412,2024-10-19,Referral,Retargeting,referral,facebook
+S00477,C0446,2024-10-29,Social,Autumn Sale,organic,facebook
+S00478,C0480,2024-09-13,Organic Search,Holiday Deals,cpc,bing
+S00479,C0310,2024-10-16,Paid Search,Newsletter_Sept,cpc,referralpartner.com
+S00480,C0165,2024-10-20,Social,Newsletter_Sept,referral,referralpartner.com
+S00481,C0333,2024-09-23,Social,Autumn Sale,email,referralpartner.com
+S00482,C0452,2024-10-02,Email,Summer Promo,referral,mailchimp
+S00483,C0469,2024-09-14,Social,Promo Blast,referral,google
+S00484,C0289,2024-10-26,Paid Search,FB Awareness,organic,mailchimp
+S00485,C0284,2024-10-30,Referral,Newsletter_Sept,email,facebook
+S00486,C0101,2024-09-22,Paid Search,Newsletter_Sept,paid,facebook
+S00487,C0256,2024-10-06,Social,Autumn Sale,referral,bing
+S00488,C0329,2024-10-18,Email,Holiday Deals,cpc,bing
+S00489,C0408,2024-09-23,Paid Search,FB Awareness,paid,hubspot
+S00490,C0095,2024-10-29,Referral,Brand Awareness,paid,google
+S00491,C0430,2024-10-25,Organic Search,Brand Awareness,organic,hubspot
+S00492,C0071,2024-10-24,Paid Search,Summer Promo,cpc,google
+S00493,C0112,2024-10-03,Email,Promo Blast,organic,referralpartner.com
+S00494,C0327,2024-10-13,Referral,Holiday Deals,referral,google
+S00495,C0004,2024-10-05,Referral,Newsletter_Sept,organic,google
+S00496,C0272,2024-10-17,Social,Autumn Sale,organic,referralpartner.com
+S00497,C0417,2024-10-15,Email,FB Awareness,organic,google
+S00498,C0269,2024-09-10,Paid Search,Retargeting,paid,referralpartner.com
+S00499,C0130,2024-10-23,Social,Autumn Sale,referral,google
+S00500,C0192,2024-09-26,Email,Retargeting,cpc,mailchimp
+S00501,C0351,2024-10-23,Organic Search,Brand Awareness,organic,hubspot
+S00502,C0195,2024-09-25,Referral,Holiday Deals,organic,bing
+S00503,C0005,2024-10-15,Paid Search,Summer Promo,referral,hubspot
+S00504,C0331,2024-10-21,Social,Summer Promo,paid,google
+S00505,C0118,2024-09-14,Referral,Holiday Deals,email,google
+S00506,C0474,2024-09-05,Social,Brand Awareness,cpc,mailchimp
+S00507,C0009,2024-09-14,Referral,FB Awareness,referral,google
+S00508,C0154,2024-09-11,Referral,Retargeting,paid,hubspot
+S00509,C0347,2024-10-28,Referral,Promo Blast,referral,bing
+S00510,C0072,2024-10-21,Organic Search,Promo Blast,organic,google
+S00511,C0224,2024-09-15,Organic Search,Promo Blast,paid,referralpartner.com
+S00512,C0489,2024-10-09,Email,Promo Blast,organic,bing
+S00513,C0140,2024-10-21,Email,Holiday Deals,cpc,mailchimp
+S00514,C0284,2024-10-31,Email,Newsletter_Sept,cpc,bing
+S00515,C0300,2024-10-13,Email,Summer Promo,paid,mailchimp
+S00516,C0409,2024-09-16,Organic Search,Summer Promo,email,facebook
+S00517,C0195,2024-10-16,Paid Search,Newsletter_Sept,email,mailchimp
+S00518,C0055,2024-09-06,Organic Search,Autumn Sale,referral,mailchimp
+S00519,C0390,2024-09-18,Organic Search,FB Awareness,organic,facebook
+S00520,C0221,2024-09-29,Referral,Newsletter_Sept,organic,google
+S00521,C0046,2024-09-23,Referral,Summer Promo,paid,referralpartner.com
+S00522,C0402,2024-09-21,Email,Brand Awareness,email,hubspot
+S00523,C0199,2024-10-20,Organic Search,Retargeting,paid,referralpartner.com
+S00524,C0087,2024-10-14,Email,FB Awareness,cpc,mailchimp
+S00525,C0155,2024-09-18,Email,FB Awareness,organic,facebook
+S00526,C0223,2024-09-18,Email,Autumn Sale,referral,google
+S00527,C0185,2024-09-17,Paid Search,Holiday Deals,paid,referralpartner.com
+S00528,C0101,2024-09-30,Organic Search,FB Awareness,email,google
+S00529,C0486,2024-09-26,Social,Newsletter_Sept,email,hubspot
+S00530,C0172,2024-09-28,Referral,FB Awareness,email,mailchimp
+S00531,C0309,2024-10-31,Paid Search,Holiday Deals,email,facebook
+S00532,C0494,2024-09-26,Social,Autumn Sale,referral,referralpartner.com
+S00533,C0401,2024-09-16,Social,Newsletter_Sept,email,hubspot
+S00534,C0187,2024-09-08,Referral,Retargeting,paid,referralpartner.com
+S00535,C0093,2024-10-14,Referral,Brand Awareness,referral,bing
+S00536,C0108,2024-09-29,Social,Summer Promo,referral,bing
+S00537,C0256,2024-09-09,Social,Retargeting,email,bing
+S00538,C0079,2024-10-16,Email,Newsletter_Sept,organic,hubspot
+S00539,C0307,2024-10-01,Referral,Newsletter_Sept,paid,referralpartner.com
+S00540,C0473,2024-10-29,Email,Brand Awareness,email,bing
+S00541,C0459,2024-10-22,Referral,Summer Promo,organic,facebook
+S00542,C0337,2024-10-13,Social,FB Awareness,paid,google
+S00543,C0289,2024-10-12,Email,Promo Blast,referral,google
+S00544,C0006,2024-09-07,Social,Retargeting,paid,bing
+S00545,C0266,2024-10-06,Referral,Retargeting,referral,mailchimp
+S00546,C0201,2024-09-30,Referral,FB Awareness,email,google
+S00547,C0248,2024-09-07,Social,Newsletter_Sept,organic,google
+S00548,C0426,2024-10-31,Paid Search,Promo Blast,email,mailchimp
+S00549,C0234,2024-10-21,Paid Search,Holiday Deals,email,hubspot
+S00550,C0050,2024-09-29,Email,Promo Blast,organic,mailchimp
+S00551,C0023,2024-10-22,Organic Search,Brand Awareness,email,bing
+S00552,C0056,2024-10-14,Paid Search,Retargeting,paid,facebook
+S00553,C0283,2024-09-11,Social,Newsletter_Sept,referral,facebook
+S00554,C0409,2024-09-26,Paid Search,FB Awareness,referral,hubspot
+S00555,C0015,2024-10-18,Referral,Retargeting,referral,referralpartner.com
+S00556,C0220,2024-09-25,Organic Search,Retargeting,cpc,mailchimp
+S00557,C0386,2024-10-16,Organic Search,Summer Promo,paid,facebook
+S00558,C0188,2024-09-21,Paid Search,Holiday Deals,organic,mailchimp
+S00559,C0344,2024-10-26,Email,Promo Blast,paid,hubspot
+S00560,C0313,2024-09-26,Referral,Summer Promo,email,mailchimp
+S00561,C0433,2024-09-30,Referral,FB Awareness,email,referralpartner.com
+S00562,C0303,2024-09-06,Paid Search,Promo Blast,organic,facebook
+S00563,C0157,2024-09-08,Paid Search,Promo Blast,cpc,referralpartner.com
+S00564,C0199,2024-09-27,Referral,FB Awareness,paid,hubspot
+S00565,C0217,2024-09-12,Email,FB Awareness,paid,facebook
+S00566,C0251,2024-09-19,Paid Search,FB Awareness,email,hubspot
+S00567,C0318,2024-09-04,Social,Brand Awareness,referral,facebook
+S00568,C0100,2024-10-23,Email,Holiday Deals,referral,bing
+S00569,C0252,2024-09-27,Email,Holiday Deals,cpc,google
+S00570,C0290,2024-09-02,Paid Search,Autumn Sale,organic,mailchimp
+S00571,C0116,2024-10-05,Social,FB Awareness,referral,referralpartner.com
+S00572,C0381,2024-10-20,Email,Summer Promo,paid,google
+S00573,C0138,2024-10-20,Referral,Promo Blast,paid,google
+S00574,C0390,2024-10-17,Email,Retargeting,referral,google
+S00575,C0377,2024-10-24,Paid Search,Autumn Sale,organic,hubspot
+S00576,C0135,2024-09-23,Organic Search,Holiday Deals,organic,facebook
+S00577,C0108,2024-10-22,Referral,Promo Blast,paid,bing
+S00578,C0220,2024-09-11,Referral,FB Awareness,cpc,facebook
+S00579,C0413,2024-09-04,Referral,Promo Blast,paid,mailchimp
+S00580,C0306,2024-10-05,Paid Search,Promo Blast,email,mailchimp
+S00581,C0294,2024-09-18,Referral,Summer Promo,cpc,hubspot
+S00582,C0471,2024-09-04,Social,FB Awareness,cpc,facebook
+S00583,C0075,2024-10-16,Social,Retargeting,referral,hubspot
+S00584,C0073,2024-10-07,Social,Newsletter_Sept,referral,hubspot
+S00585,C0039,2024-10-11,Organic Search,Newsletter_Sept,paid,bing
+S00586,C0143,2024-10-15,Social,Holiday Deals,referral,mailchimp
+S00587,C0298,2024-09-01,Organic Search,Holiday Deals,email,google
+S00588,C0408,2024-10-05,Email,Retargeting,referral,facebook
+S00589,C0254,2024-09-18,Social,Autumn Sale,email,referralpartner.com
+S00590,C0296,2024-09-09,Referral,Holiday Deals,email,bing
+S00591,C0391,2024-09-04,Organic Search,Summer Promo,referral,google
+S00592,C0064,2024-10-30,Paid Search,Holiday Deals,referral,google
+S00593,C0491,2024-09-28,Paid Search,FB Awareness,email,facebook
+S00594,C0448,2024-10-30,Social,Summer Promo,email,mailchimp
+S00595,C0043,2024-09-24,Paid Search,Brand Awareness,referral,bing
+S00596,C0157,2024-10-17,Paid Search,Newsletter_Sept,organic,bing
+S00597,C0049,2024-09-01,Paid Search,Holiday Deals,organic,facebook
+S00598,C0304,2024-09-15,Referral,Holiday Deals,organic,google
+S00599,C0357,2024-09-22,Organic Search,Newsletter_Sept,cpc,hubspot
+S00600,C0037,2024-09-15,Email,Summer Promo,organic,google
+S00601,C0161,2024-09-24,Social,FB Awareness,referral,facebook
+S00602,C0329,2024-10-14,Paid Search,Summer Promo,paid,referralpartner.com
+S00603,C0005,2024-10-10,Paid Search,Holiday Deals,email,bing
+S00604,C0110,2024-10-11,Paid Search,Newsletter_Sept,paid,bing
+S00605,C0227,2024-10-26,Paid Search,Summer Promo,organic,facebook
+S00606,C0386,2024-09-08,Referral,Newsletter_Sept,email,hubspot
+S00607,C0162,2024-10-21,Paid Search,Retargeting,email,bing
+S00608,C0044,2024-09-16,Referral,Autumn Sale,organic,bing
+S00609,C0449,2024-09-20,Paid Search,Retargeting,referral,mailchimp
+S00610,C0331,2024-09-04,Paid Search,Holiday Deals,referral,google
+S00611,C0124,2024-10-02,Referral,Summer Promo,paid,google
+S00612,C0185,2024-10-30,Social,FB Awareness,referral,referralpartner.com
+S00613,C0216,2024-09-24,Referral,FB Awareness,referral,google
+S00614,C0009,2024-10-08,Organic Search,Brand Awareness,email,facebook
+S00615,C0021,2024-10-30,Organic Search,Newsletter_Sept,paid,mailchimp
+S00616,C0322,2024-10-16,Referral,Newsletter_Sept,referral,bing
+S00617,C0206,2024-09-06,Referral,FB Awareness,email,google
+S00618,C0159,2024-09-06,Referral,Retargeting,cpc,referralpartner.com
+S00619,C0168,2024-09-26,Referral,Summer Promo,email,bing
+S00620,C0224,2024-10-17,Paid Search,Brand Awareness,cpc,google
+S00621,C0474,2024-09-28,Organic Search,Holiday Deals,paid,referralpartner.com
+S00622,C0029,2024-09-20,Paid Search,Summer Promo,organic,bing
+S00623,C0071,2024-10-15,Organic Search,FB Awareness,referral,mailchimp
+S00624,C0268,2024-10-04,Social,FB Awareness,email,facebook
+S00625,C0384,2024-10-20,Social,Summer Promo,organic,mailchimp
+S00626,C0414,2024-09-28,Social,Summer Promo,email,bing
+S00627,C0500,2024-10-07,Organic Search,Holiday Deals,referral,referralpartner.com
+S00628,C0185,2024-09-04,Email,FB Awareness,email,facebook
+S00629,C0131,2024-10-20,Organic Search,Summer Promo,cpc,bing
+S00630,C0261,2024-09-01,Organic Search,Brand Awareness,cpc,google
+S00631,C0242,2024-09-24,Email,FB Awareness,cpc,google
+S00632,C0284,2024-10-22,Email,Retargeting,email,facebook
+S00633,C0214,2024-10-29,Social,Autumn Sale,organic,referralpartner.com
+S00634,C0191,2024-09-08,Referral,Brand Awareness,cpc,facebook
+S00635,C0412,2024-10-04,Organic Search,Newsletter_Sept,organic,hubspot
+S00636,C0444,2024-09-19,Social,Promo Blast,organic,referralpartner.com
+S00637,C0234,2024-09-01,Social,Retargeting,email,referralpartner.com
+S00638,C0402,2024-09-20,Referral,Retargeting,referral,mailchimp
+S00639,C0303,2024-10-02,Paid Search,Retargeting,cpc,google
+S00640,C0478,2024-09-27,Organic Search,Retargeting,paid,mailchimp
+S00641,C0326,2024-10-24,Organic Search,Promo Blast,organic,bing
+S00642,C0193,2024-10-25,Social,Summer Promo,cpc,referralpartner.com
+S00643,C0122,2024-09-27,Email,Brand Awareness,cpc,bing
+S00644,C0144,2024-09-06,Organic Search,Retargeting,paid,hubspot
+S00645,C0359,2024-10-28,Social,Holiday Deals,organic,referralpartner.com
+S00646,C0049,2024-10-03,Paid Search,Newsletter_Sept,organic,referralpartner.com
+S00647,C0291,2024-09-04,Email,FB Awareness,cpc,mailchimp
+S00648,C0134,2024-10-25,Social,Newsletter_Sept,email,mailchimp
+S00649,C0232,2024-09-18,Paid Search,Summer Promo,cpc,facebook
+S00650,C0400,2024-10-20,Referral,Summer Promo,cpc,google
+S00651,C0085,2024-09-29,Email,Promo Blast,referral,google
+S00652,C0275,2024-09-23,Paid Search,Holiday Deals,email,hubspot
+S00653,C0136,2024-10-25,Organic Search,Summer Promo,cpc,bing
+S00654,C0156,2024-10-23,Referral,Brand Awareness,cpc,mailchimp
+S00655,C0076,2024-09-06,Paid Search,Promo Blast,referral,referralpartner.com
+S00656,C0026,2024-10-14,Social,Autumn Sale,cpc,google
+S00657,C0488,2024-09-26,Email,Retargeting,organic,hubspot
+S00658,C0053,2024-10-22,Paid Search,Summer Promo,organic,google
+S00659,C0426,2024-10-20,Paid Search,FB Awareness,cpc,hubspot
+S00660,C0191,2024-10-14,Organic Search,Autumn Sale,organic,google
+S00661,C0034,2024-09-13,Email,FB Awareness,organic,mailchimp
+S00662,C0063,2024-09-03,Email,Brand Awareness,cpc,referralpartner.com
+S00663,C0222,2024-10-23,Email,Holiday Deals,organic,hubspot
+S00664,C0350,2024-09-28,Paid Search,Promo Blast,cpc,facebook
+S00665,C0141,2024-09-18,Email,FB Awareness,organic,referralpartner.com
+S00666,C0318,2024-10-10,Paid Search,Autumn Sale,referral,hubspot
+S00667,C0452,2024-10-06,Email,Brand Awareness,organic,mailchimp
+S00668,C0197,2024-09-09,Email,Retargeting,paid,facebook
+S00669,C0323,2024-10-22,Referral,Brand Awareness,referral,bing
+S00670,C0184,2024-10-01,Referral,Holiday Deals,email,referralpartner.com
+S00671,C0258,2024-09-21,Email,Autumn Sale,cpc,google
+S00672,C0164,2024-10-09,Paid Search,Brand Awareness,email,google
+S00673,C0415,2024-10-01,Referral,Promo Blast,paid,facebook
+S00674,C0499,2024-09-11,Organic Search,Retargeting,cpc,mailchimp
+S00675,C0274,2024-10-23,Organic Search,Retargeting,paid,hubspot
+S00676,C0182,2024-10-30,Paid Search,FB Awareness,cpc,referralpartner.com
+S00677,C0163,2024-10-22,Social,Brand Awareness,email,referralpartner.com
+S00678,C0289,2024-09-10,Referral,Retargeting,referral,referralpartner.com
+S00679,C0159,2024-09-12,Email,Brand Awareness,organic,google
+S00680,C0120,2024-10-09,Paid Search,Brand Awareness,paid,hubspot
+S00681,C0001,2024-09-22,Referral,Retargeting,cpc,mailchimp
+S00682,C0368,2024-09-12,Social,Brand Awareness,organic,facebook
+S00683,C0301,2024-10-16,Paid Search,Summer Promo,paid,mailchimp
+S00684,C0492,2024-09-05,Social,Newsletter_Sept,paid,google
+S00685,C0173,2024-09-20,Social,FB Awareness,cpc,bing
+S00686,C0486,2024-09-28,Email,Promo Blast,cpc,bing
+S00687,C0496,2024-10-06,Referral,Promo Blast,cpc,bing
+S00688,C0302,2024-10-23,Paid Search,Newsletter_Sept,email,bing
+S00689,C0353,2024-09-19,Paid Search,FB Awareness,organic,bing
+S00690,C0486,2024-10-07,Email,Brand Awareness,cpc,referralpartner.com
+S00691,C0163,2024-10-29,Referral,Retargeting,paid,google
+S00692,C0480,2024-10-02,Paid Search,Promo Blast,organic,facebook
+S00693,C0178,2024-09-21,Paid Search,Summer Promo,email,hubspot
+S00694,C0006,2024-09-17,Paid Search,Retargeting,organic,mailchimp
+S00695,C0132,2024-10-21,Organic Search,Brand Awareness,organic,hubspot
+S00696,C0225,2024-10-17,Email,FB Awareness,referral,hubspot
+S00697,C0452,2024-09-25,Social,Newsletter_Sept,organic,hubspot
+S00698,C0404,2024-10-26,Referral,Retargeting,cpc,hubspot
+S00699,C0038,2024-10-22,Organic Search,Autumn Sale,organic,mailchimp
+S00700,C0134,2024-10-31,Organic Search,Summer Promo,email,facebook
+S00701,C0455,2024-09-25,Paid Search,Summer Promo,paid,google
+S00702,C0174,2024-10-09,Referral,Holiday Deals,organic,hubspot
+S00703,C0483,2024-10-12,Paid Search,Newsletter_Sept,cpc,google
+S00704,C0052,2024-09-22,Paid Search,Retargeting,referral,bing
+S00705,C0284,2024-10-17,Referral,Autumn Sale,email,mailchimp
+S00706,C0122,2024-09-07,Organic Search,Newsletter_Sept,paid,referralpartner.com
+S00707,C0431,2024-10-02,Paid Search,Brand Awareness,email,google
+S00708,C0219,2024-09-06,Social,Holiday Deals,cpc,google
+S00709,C0014,2024-09-14,Paid Search,Autumn Sale,organic,hubspot
+S00710,C0433,2024-09-08,Social,Newsletter_Sept,referral,hubspot
+S00711,C0459,2024-10-13,Social,Summer Promo,paid,hubspot
+S00712,C0095,2024-09-24,Email,Promo Blast,cpc,hubspot
+S00713,C0023,2024-09-17,Email,Holiday Deals,email,facebook
+S00714,C0429,2024-09-18,Referral,Brand Awareness,cpc,bing
+S00715,C0342,2024-09-07,Organic Search,Promo Blast,paid,hubspot
+S00716,C0498,2024-10-19,Referral,Retargeting,paid,google
+S00717,C0431,2024-09-25,Referral,Newsletter_Sept,paid,bing
+S00718,C0444,2024-10-30,Email,Retargeting,referral,mailchimp
+S00719,C0041,2024-09-26,Organic Search,FB Awareness,organic,hubspot
+S00720,C0089,2024-10-31,Paid Search,Retargeting,cpc,facebook
+S00721,C0022,2024-09-28,Organic Search,Newsletter_Sept,cpc,bing
+S00722,C0076,2024-10-24,Referral,Autumn Sale,email,bing
+S00723,C0469,2024-10-22,Organic Search,Summer Promo,referral,referralpartner.com
+S00724,C0204,2024-10-06,Social,Autumn Sale,paid,hubspot
+S00725,C0470,2024-10-26,Organic Search,Newsletter_Sept,organic,hubspot
+S00726,C0077,2024-09-10,Referral,Summer Promo,organic,referralpartner.com
+S00727,C0400,2024-09-07,Social,Promo Blast,referral,mailchimp
+S00728,C0197,2024-10-12,Email,Holiday Deals,organic,facebook
+S00729,C0142,2024-09-26,Paid Search,Newsletter_Sept,organic,hubspot
+S00730,C0456,2024-10-27,Social,Retargeting,organic,bing
+S00731,C0244,2024-10-29,Social,Promo Blast,organic,mailchimp
+S00732,C0419,2024-10-21,Social,Autumn Sale,email,hubspot
+S00733,C0440,2024-10-15,Organic Search,Retargeting,cpc,mailchimp
+S00734,C0499,2024-10-18,Email,Promo Blast,email,bing
+S00735,C0214,2024-10-09,Organic Search,Retargeting,referral,facebook
+S00736,C0468,2024-10-23,Email,Holiday Deals,paid,mailchimp
+S00737,C0421,2024-09-04,Referral,FB Awareness,organic,mailchimp
+S00738,C0364,2024-10-03,Email,FB Awareness,paid,referralpartner.com
+S00739,C0015,2024-09-12,Paid Search,Retargeting,organic,facebook
+S00740,C0017,2024-09-30,Organic Search,Promo Blast,cpc,mailchimp
+S00741,C0189,2024-10-23,Email,Newsletter_Sept,organic,bing
+S00742,C0016,2024-09-16,Social,Holiday Deals,paid,hubspot
+S00743,C0091,2024-10-26,Email,Promo Blast,email,facebook
+S00744,C0429,2024-10-28,Social,Summer Promo,email,google
+S00745,C0198,2024-09-04,Paid Search,Retargeting,cpc,bing
+S00746,C0116,2024-10-14,Paid Search,Autumn Sale,referral,referralpartner.com
+S00747,C0011,2024-10-26,Organic Search,Holiday Deals,cpc,bing
+S00748,C0089,2024-10-09,Organic Search,Retargeting,email,referralpartner.com
+S00749,C0413,2024-10-31,Social,Autumn Sale,referral,hubspot
+S00750,C0437,2024-09-23,Email,Autumn Sale,cpc,hubspot
+S00751,C0155,2024-10-14,Referral,Newsletter_Sept,paid,google
+S00752,C0004,2024-10-03,Social,Autumn Sale,email,bing
+S00753,C0056,2024-10-01,Organic Search,Promo Blast,email,bing
+S00754,C0167,2024-10-26,Social,Autumn Sale,email,facebook
+S00755,C0077,2024-10-04,Paid Search,Brand Awareness,paid,hubspot
+S00756,C0339,2024-09-21,Paid Search,Brand Awareness,referral,mailchimp
+S00757,C0133,2024-10-29,Email,Newsletter_Sept,referral,bing
+S00758,C0019,2024-10-08,Referral,Retargeting,email,bing
+S00759,C0366,2024-09-15,Referral,Holiday Deals,email,referralpartner.com
+S00760,C0154,2024-10-25,Paid Search,FB Awareness,email,google
+S00761,C0242,2024-09-09,Social,FB Awareness,email,bing
+S00762,C0046,2024-09-15,Social,Retargeting,email,hubspot
+S00763,C0404,2024-10-27,Social,Promo Blast,email,referralpartner.com
+S00764,C0151,2024-09-30,Organic Search,Holiday Deals,organic,bing
+S00765,C0299,2024-10-08,Referral,Summer Promo,referral,facebook
+S00766,C0257,2024-09-08,Email,Autumn Sale,referral,google
+S00767,C0446,2024-10-25,Paid Search,FB Awareness,cpc,mailchimp
+S00768,C0210,2024-10-07,Email,FB Awareness,email,bing
+S00769,C0093,2024-10-20,Organic Search,Holiday Deals,email,bing
+S00770,C0091,2024-09-21,Organic Search,Brand Awareness,referral,mailchimp
+S00771,C0108,2024-10-19,Paid Search,FB Awareness,referral,google
+S00772,C0067,2024-10-10,Email,Newsletter_Sept,referral,hubspot
+S00773,C0495,2024-10-01,Email,Brand Awareness,organic,referralpartner.com
+S00774,C0103,2024-10-17,Social,Brand Awareness,email,referralpartner.com
+S00775,C0098,2024-09-02,Organic Search,Retargeting,cpc,bing
+S00776,C0450,2024-09-23,Social,FB Awareness,organic,hubspot
+S00777,C0258,2024-10-08,Social,FB Awareness,organic,google
+S00778,C0153,2024-10-31,Social,Holiday Deals,paid,referralpartner.com
+S00779,C0269,2024-09-22,Email,FB Awareness,email,hubspot
+S00780,C0184,2024-10-19,Paid Search,FB Awareness,referral,google
+S00781,C0117,2024-09-15,Paid Search,Retargeting,organic,referralpartner.com
+S00782,C0259,2024-09-11,Organic Search,Promo Blast,organic,hubspot
+S00783,C0449,2024-10-11,Social,Brand Awareness,paid,google
+S00784,C0339,2024-09-07,Organic Search,Brand Awareness,organic,hubspot
+S00785,C0228,2024-09-25,Organic Search,Autumn Sale,referral,bing
+S00786,C0079,2024-09-14,Organic Search,Autumn Sale,referral,bing
+S00787,C0052,2024-10-13,Referral,Autumn Sale,paid,referralpartner.com
+S00788,C0359,2024-09-09,Email,Summer Promo,paid,bing
+S00789,C0317,2024-09-08,Social,Summer Promo,organic,hubspot
+S00790,C0102,2024-10-09,Paid Search,Autumn Sale,paid,facebook
+S00791,C0184,2024-10-16,Email,Autumn Sale,cpc,google
+S00792,C0281,2024-10-02,Paid Search,Holiday Deals,email,facebook
+S00793,C0002,2024-09-01,Organic Search,Summer Promo,paid,bing
+S00794,C0253,2024-09-10,Organic Search,Summer Promo,organic,mailchimp
+S00795,C0330,2024-09-15,Email,Autumn Sale,email,hubspot
+S00796,C0026,2024-09-07,Paid Search,Brand Awareness,email,mailchimp
+S00797,C0411,2024-10-14,Social,Newsletter_Sept,organic,google
+S00798,C0436,2024-10-19,Organic Search,Brand Awareness,cpc,bing
+S00799,C0332,2024-09-11,Social,Promo Blast,referral,referralpartner.com
+S00800,C0138,2024-10-27,Organic Search,Promo Blast,email,facebook
+S00801,C0059,2024-09-26,Email,Holiday Deals,email,hubspot
+S00802,C0354,2024-10-25,Email,Newsletter_Sept,cpc,google
+S00803,C0068,2024-10-15,Organic Search,FB Awareness,organic,hubspot
+S00804,C0467,2024-10-08,Email,Holiday Deals,cpc,referralpartner.com
+S00805,C0195,2024-10-20,Social,Brand Awareness,cpc,hubspot
+S00806,C0472,2024-10-02,Organic Search,Newsletter_Sept,referral,google
+S00807,C0033,2024-09-17,Social,Brand Awareness,paid,bing
+S00808,C0296,2024-10-17,Referral,Retargeting,email,referralpartner.com
+S00809,C0268,2024-10-15,Referral,Summer Promo,referral,bing
+S00810,C0373,2024-09-16,Email,Promo Blast,referral,facebook
+S00811,C0430,2024-10-23,Referral,Brand Awareness,organic,bing
+S00812,C0479,2024-09-11,Referral,Holiday Deals,referral,facebook
+S00813,C0039,2024-10-19,Email,Promo Blast,cpc,mailchimp
+S00814,C0497,2024-09-18,Organic Search,Retargeting,paid,bing
+S00815,C0194,2024-09-26,Paid Search,Summer Promo,referral,hubspot
+S00816,C0411,2024-10-07,Email,Summer Promo,referral,hubspot
+S00817,C0162,2024-09-08,Email,Brand Awareness,organic,hubspot
+S00818,C0212,2024-09-03,Referral,Brand Awareness,organic,referralpartner.com
+S00819,C0494,2024-10-10,Social,Retargeting,referral,mailchimp
+S00820,C0187,2024-10-23,Organic Search,Retargeting,referral,mailchimp
+S00821,C0287,2024-10-20,Referral,Holiday Deals,email,bing
+S00822,C0232,2024-09-08,Organic Search,Retargeting,organic,mailchimp
+S00823,C0182,2024-10-24,Social,Promo Blast,organic,google
+S00824,C0460,2024-09-11,Email,FB Awareness,referral,google
+S00825,C0131,2024-10-10,Paid Search,Retargeting,organic,hubspot
+S00826,C0111,2024-09-30,Paid Search,Promo Blast,organic,hubspot
+S00827,C0024,2024-10-30,Referral,Summer Promo,referral,hubspot
+S00828,C0338,2024-10-08,Referral,FB Awareness,referral,google
+S00829,C0272,2024-10-18,Organic Search,Newsletter_Sept,paid,hubspot
+S00830,C0474,2024-10-03,Paid Search,FB Awareness,cpc,google
+S00831,C0199,2024-10-13,Referral,Promo Blast,paid,hubspot
+S00832,C0215,2024-10-09,Paid Search,Autumn Sale,referral,mailchimp
+S00833,C0497,2024-09-19,Email,FB Awareness,cpc,hubspot
+S00834,C0309,2024-10-15,Referral,Autumn Sale,paid,mailchimp
+S00835,C0365,2024-10-18,Referral,Retargeting,cpc,facebook
+S00836,C0320,2024-10-16,Social,Promo Blast,cpc,bing
+S00837,C0333,2024-09-12,Referral,Promo Blast,organic,mailchimp
+S00838,C0288,2024-10-01,Referral,Newsletter_Sept,paid,mailchimp
+S00839,C0450,2024-10-25,Email,Brand Awareness,paid,google
+S00840,C0013,2024-09-25,Paid Search,Brand Awareness,organic,facebook
+S00841,C0137,2024-10-19,Paid Search,Autumn Sale,email,facebook
+S00842,C0430,2024-09-04,Social,Retargeting,paid,google
+S00843,C0184,2024-10-23,Email,Summer Promo,paid,bing
+S00844,C0379,2024-10-06,Paid Search,Newsletter_Sept,cpc,referralpartner.com
+S00845,C0402,2024-10-21,Social,Brand Awareness,referral,hubspot
+S00846,C0214,2024-10-21,Social,Brand Awareness,organic,bing
+S00847,C0129,2024-09-13,Referral,Holiday Deals,cpc,bing
+S00848,C0361,2024-10-16,Social,Retargeting,cpc,mailchimp
+S00849,C0230,2024-09-12,Organic Search,FB Awareness,cpc,bing
+S00850,C0264,2024-09-08,Email,Brand Awareness,referral,mailchimp
+S00851,C0285,2024-09-17,Paid Search,FB Awareness,paid,mailchimp
+S00852,C0003,2024-09-22,Email,FB Awareness,organic,facebook
+S00853,C0476,2024-09-21,Referral,Brand Awareness,paid,bing
+S00854,C0155,2024-10-02,Referral,Promo Blast,organic,bing
+S00855,C0163,2024-10-04,Paid Search,FB Awareness,paid,google
+S00856,C0403,2024-10-03,Paid Search,Newsletter_Sept,paid,referralpartner.com
+S00857,C0207,2024-09-06,Social,Retargeting,cpc,bing
+S00858,C0170,2024-09-22,Social,Autumn Sale,cpc,referralpartner.com
+S00859,C0272,2024-10-01,Referral,Brand Awareness,organic,bing
+S00860,C0178,2024-09-29,Paid Search,Retargeting,organic,bing
+S00861,C0454,2024-09-21,Email,Summer Promo,referral,mailchimp
+S00862,C0277,2024-10-17,Social,Brand Awareness,paid,mailchimp
+S00863,C0264,2024-10-22,Referral,Holiday Deals,referral,google
+S00864,C0152,2024-10-28,Paid Search,Promo Blast,paid,google
+S00865,C0486,2024-09-07,Paid Search,Brand Awareness,organic,facebook
+S00866,C0344,2024-10-11,Paid Search,Newsletter_Sept,organic,facebook
+S00867,C0276,2024-10-24,Email,Summer Promo,cpc,google
+S00868,C0236,2024-10-16,Social,Brand Awareness,organic,google
+S00869,C0028,2024-09-12,Social,Summer Promo,paid,facebook
+S00870,C0467,2024-09-17,Email,Newsletter_Sept,referral,bing
+S00871,C0208,2024-09-28,Social,Brand Awareness,referral,bing
+S00872,C0061,2024-10-05,Organic Search,Summer Promo,paid,google
+S00873,C0359,2024-10-25,Organic Search,Promo Blast,paid,google
+S00874,C0149,2024-10-21,Social,Summer Promo,email,hubspot
+S00875,C0196,2024-09-26,Organic Search,Holiday Deals,cpc,referralpartner.com
+S00876,C0113,2024-09-09,Email,Autumn Sale,cpc,mailchimp
+S00877,C0347,2024-10-27,Social,Brand Awareness,paid,referralpartner.com
+S00878,C0073,2024-09-08,Organic Search,Brand Awareness,paid,referralpartner.com
+S00879,C0202,2024-10-05,Referral,Summer Promo,email,facebook
+S00880,C0384,2024-10-18,Social,Retargeting,referral,bing
+S00881,C0436,2024-10-03,Paid Search,FB Awareness,cpc,facebook
+S00882,C0316,2024-10-24,Social,Retargeting,organic,facebook
+S00883,C0344,2024-10-22,Referral,Brand Awareness,paid,hubspot
+S00884,C0331,2024-10-06,Organic Search,Autumn Sale,organic,mailchimp
+S00885,C0051,2024-09-13,Referral,Holiday Deals,email,mailchimp
+S00886,C0066,2024-10-13,Paid Search,Summer Promo,email,referralpartner.com
+S00887,C0036,2024-10-28,Paid Search,Promo Blast,referral,hubspot
+S00888,C0169,2024-10-10,Social,FB Awareness,paid,referralpartner.com
+S00889,C0187,2024-10-22,Social,Newsletter_Sept,cpc,google
+S00890,C0161,2024-09-16,Paid Search,Newsletter_Sept,email,mailchimp
+S00891,C0069,2024-10-14,Social,Holiday Deals,referral,hubspot
+S00892,C0184,2024-10-20,Social,Holiday Deals,paid,google
+S00893,C0090,2024-10-12,Referral,Summer Promo,email,facebook
+S00894,C0457,2024-10-05,Paid Search,Autumn Sale,organic,bing
+S00895,C0039,2024-10-28,Organic Search,Brand Awareness,paid,referralpartner.com
+S00896,C0208,2024-10-20,Referral,Retargeting,organic,referralpartner.com
+S00897,C0134,2024-10-05,Referral,Holiday Deals,cpc,mailchimp
+S00898,C0201,2024-09-15,Referral,Autumn Sale,cpc,hubspot
+S00899,C0257,2024-10-03,Organic Search,Newsletter_Sept,email,referralpartner.com
+S00900,C0006,2024-10-13,Paid Search,FB Awareness,paid,facebook
+S00901,C0229,2024-09-11,Paid Search,FB Awareness,referral,mailchimp
+S00902,C0021,2024-09-15,Email,Retargeting,organic,mailchimp
+S00903,C0190,2024-09-15,Organic Search,Retargeting,paid,mailchimp
+S00904,C0199,2024-10-01,Email,Brand Awareness,organic,bing
+S00905,C0166,2024-09-07,Referral,Autumn Sale,email,referralpartner.com
+S00906,C0279,2024-10-07,Paid Search,Newsletter_Sept,referral,mailchimp
+S00907,C0301,2024-10-12,Organic Search,Autumn Sale,referral,facebook
+S00908,C0265,2024-09-26,Social,Promo Blast,referral,hubspot
+S00909,C0455,2024-10-09,Organic Search,FB Awareness,referral,facebook
+S00910,C0118,2024-09-05,Referral,Autumn Sale,cpc,facebook
+S00911,C0096,2024-09-11,Social,Summer Promo,cpc,hubspot
+S00912,C0416,2024-09-22,Organic Search,Holiday Deals,referral,hubspot
+S00913,C0108,2024-10-08,Paid Search,Newsletter_Sept,organic,facebook
+S00914,C0023,2024-09-09,Referral,FB Awareness,cpc,bing
+S00915,C0263,2024-09-03,Referral,FB Awareness,organic,facebook
+S00916,C0133,2024-10-30,Paid Search,Newsletter_Sept,paid,referralpartner.com
+S00917,C0327,2024-09-02,Social,Summer Promo,cpc,hubspot
+S00918,C0311,2024-10-01,Email,FB Awareness,cpc,hubspot
+S00919,C0308,2024-09-10,Referral,FB Awareness,paid,bing
+S00920,C0262,2024-09-17,Paid Search,Promo Blast,referral,referralpartner.com
+S00921,C0303,2024-09-05,Paid Search,Newsletter_Sept,referral,facebook
+S00922,C0056,2024-09-02,Paid Search,Newsletter_Sept,cpc,referralpartner.com
+S00923,C0050,2024-09-12,Email,Brand Awareness,paid,referralpartner.com
+S00924,C0386,2024-09-08,Organic Search,Holiday Deals,cpc,referralpartner.com
+S00925,C0277,2024-10-23,Organic Search,Newsletter_Sept,paid,hubspot
+S00926,C0190,2024-10-26,Organic Search,Newsletter_Sept,cpc,hubspot
+S00927,C0405,2024-10-20,Email,Promo Blast,paid,bing
+S00928,C0465,2024-10-19,Referral,Summer Promo,referral,facebook
+S00929,C0131,2024-10-01,Paid Search,Summer Promo,email,referralpartner.com
+S00930,C0449,2024-10-05,Email,Autumn Sale,cpc,google
+S00931,C0364,2024-10-18,Organic Search,Summer Promo,paid,google
+S00932,C0193,2024-10-12,Paid Search,Promo Blast,referral,mailchimp
+S00933,C0055,2024-09-10,Email,Autumn Sale,email,referralpartner.com
+S00934,C0217,2024-10-07,Social,Autumn Sale,referral,facebook
+S00935,C0212,2024-10-06,Referral,Holiday Deals,cpc,mailchimp
+S00936,C0287,2024-10-06,Email,Autumn Sale,email,referralpartner.com
+S00937,C0177,2024-10-20,Email,FB Awareness,organic,bing
+S00938,C0118,2024-09-29,Paid Search,Summer Promo,cpc,referralpartner.com
+S00939,C0206,2024-10-21,Social,Brand Awareness,cpc,hubspot
+S00940,C0494,2024-10-11,Organic Search,Summer Promo,cpc,hubspot
+S00941,C0475,2024-10-09,Email,Summer Promo,organic,mailchimp
+S00942,C0114,2024-09-24,Organic Search,Brand Awareness,referral,hubspot
+S00943,C0315,2024-10-12,Referral,Autumn Sale,paid,google
+S00944,C0485,2024-10-20,Paid Search,Holiday Deals,referral,google
+S00945,C0104,2024-10-25,Referral,Autumn Sale,cpc,google
+S00946,C0402,2024-10-09,Referral,Retargeting,paid,facebook
+S00947,C0346,2024-09-03,Social,Retargeting,organic,facebook
+S00948,C0045,2024-09-18,Email,Promo Blast,referral,hubspot
+S00949,C0301,2024-09-13,Referral,Brand Awareness,organic,google
+S00950,C0282,2024-09-19,Referral,Promo Blast,email,mailchimp
+S00951,C0116,2024-10-09,Paid Search,Holiday Deals,referral,referralpartner.com
+S00952,C0003,2024-09-17,Paid Search,Newsletter_Sept,paid,google
+S00953,C0287,2024-09-05,Referral,Autumn Sale,email,google
+S00954,C0412,2024-10-03,Social,Autumn Sale,referral,hubspot
+S00955,C0289,2024-10-01,Paid Search,Promo Blast,referral,bing
+S00956,C0236,2024-10-28,Referral,Brand Awareness,referral,google
+S00957,C0133,2024-09-05,Email,Retargeting,cpc,mailchimp
+S00958,C0212,2024-09-23,Referral,Brand Awareness,email,facebook
+S00959,C0148,2024-09-06,Email,Promo Blast,organic,referralpartner.com
+S00960,C0477,2024-09-12,Email,Promo Blast,email,facebook
+S00961,C0458,2024-10-07,Social,FB Awareness,cpc,hubspot
+S00962,C0378,2024-09-13,Paid Search,Retargeting,email,facebook
+S00963,C0118,2024-09-13,Paid Search,Promo Blast,cpc,google
+S00964,C0062,2024-10-29,Organic Search,Holiday Deals,paid,google
+S00965,C0392,2024-10-25,Referral,Brand Awareness,referral,mailchimp
+S00966,C0318,2024-09-21,Email,Autumn Sale,referral,facebook
+S00967,C0392,2024-10-29,Referral,Autumn Sale,referral,facebook
+S00968,C0385,2024-10-07,Paid Search,Brand Awareness,paid,hubspot
+S00969,C0245,2024-10-31,Referral,Brand Awareness,paid,mailchimp
+S00970,C0202,2024-10-26,Paid Search,Holiday Deals,organic,bing
+S00971,C0266,2024-09-30,Social,Brand Awareness,organic,bing
+S00972,C0108,2024-09-25,Referral,Summer Promo,email,mailchimp
+S00973,C0314,2024-10-26,Social,FB Awareness,paid,mailchimp
+S00974,C0122,2024-09-18,Email,Promo Blast,email,facebook
+S00975,C0256,2024-09-28,Paid Search,Newsletter_Sept,email,mailchimp
+S00976,C0438,2024-09-26,Social,Holiday Deals,cpc,referralpartner.com
+S00977,C0068,2024-10-07,Paid Search,Summer Promo,email,facebook
+S00978,C0285,2024-09-28,Email,Retargeting,cpc,bing
+S00979,C0077,2024-10-01,Organic Search,FB Awareness,referral,hubspot
+S00980,C0069,2024-10-28,Referral,Promo Blast,referral,mailchimp
+S00981,C0129,2024-10-06,Referral,Brand Awareness,referral,google
+S00982,C0354,2024-09-11,Organic Search,Retargeting,email,hubspot
+S00983,C0430,2024-10-11,Organic Search,Holiday Deals,email,mailchimp
+S00984,C0185,2024-09-24,Referral,Autumn Sale,email,google
+S00985,C0211,2024-09-08,Social,Retargeting,paid,referralpartner.com
+S00986,C0333,2024-10-12,Referral,FB Awareness,email,mailchimp
+S00987,C0167,2024-10-14,Referral,Holiday Deals,referral,google
+S00988,C0196,2024-10-10,Social,Holiday Deals,cpc,facebook
+S00989,C0328,2024-10-22,Social,Newsletter_Sept,paid,referralpartner.com
+S00990,C0208,2024-10-25,Organic Search,Summer Promo,cpc,mailchimp
+S00991,C0117,2024-09-21,Social,Autumn Sale,email,referralpartner.com
+S00992,C0331,2024-09-26,Social,Holiday Deals,email,bing
+S00993,C0301,2024-10-04,Email,Newsletter_Sept,cpc,facebook
+S00994,C0438,2024-09-02,Paid Search,Retargeting,email,bing
+S00995,C0359,2024-10-18,Organic Search,Retargeting,cpc,hubspot
+S00996,C0053,2024-09-07,Organic Search,Holiday Deals,paid,google
+S00997,C0014,2024-10-20,Email,Summer Promo,organic,mailchimp
+S00998,C0317,2024-09-10,Organic Search,Newsletter_Sept,email,facebook
+S00999,C0127,2024-10-18,Social,Holiday Deals,cpc,facebook
+S01000,C0270,2024-10-24,Paid Search,Brand Awareness,organic,bing
+S01001,C0183,2024-10-26,Social,Holiday Deals,referral,referralpartner.com
+S01002,C0479,2024-09-18,Referral,Holiday Deals,cpc,bing
+S01003,C0277,2024-09-12,Referral,Holiday Deals,paid,hubspot
+S01004,C0269,2024-10-11,Referral,Autumn Sale,email,hubspot
+S01005,C0277,2024-09-15,Organic Search,Holiday Deals,email,mailchimp
+S01006,C0212,2024-09-17,Paid Search,Autumn Sale,organic,google
+S01007,C0268,2024-10-23,Paid Search,Promo Blast,email,hubspot
+S01008,C0274,2024-09-01,Email,Holiday Deals,email,google
+S01009,C0393,2024-09-28,Social,Retargeting,organic,referralpartner.com
+S01010,C0192,2024-09-13,Email,Newsletter_Sept,referral,facebook
+S01011,C0084,2024-10-16,Email,Newsletter_Sept,cpc,mailchimp
+S01012,C0041,2024-09-28,Paid Search,Autumn Sale,email,bing
+S01013,C0381,2024-10-05,Social,Newsletter_Sept,cpc,google
+S01014,C0094,2024-09-09,Social,Summer Promo,referral,referralpartner.com
+S01015,C0232,2024-09-18,Referral,Holiday Deals,cpc,mailchimp
+S01016,C0010,2024-09-10,Organic Search,Brand Awareness,cpc,google
+S01017,C0145,2024-09-18,Paid Search,Holiday Deals,organic,facebook
+S01018,C0047,2024-09-10,Organic Search,Holiday Deals,cpc,mailchimp
+S01019,C0216,2024-09-20,Email,Promo Blast,referral,bing
+S01020,C0406,2024-09-03,Social,Summer Promo,cpc,google
+S01021,C0137,2024-10-20,Email,Summer Promo,paid,hubspot
+S01022,C0093,2024-09-13,Social,Newsletter_Sept,organic,google
+S01023,C0499,2024-10-20,Paid Search,Newsletter_Sept,referral,facebook
+S01024,C0378,2024-09-03,Paid Search,Holiday Deals,organic,referralpartner.com
+S01025,C0341,2024-09-14,Email,Newsletter_Sept,email,mailchimp
+S01026,C0082,2024-10-11,Organic Search,Summer Promo,email,hubspot
+S01027,C0327,2024-09-20,Paid Search,Promo Blast,organic,bing
+S01028,C0112,2024-09-08,Paid Search,Newsletter_Sept,email,google
+S01029,C0086,2024-10-21,Social,Summer Promo,referral,facebook
+S01030,C0005,2024-09-03,Referral,Holiday Deals,paid,facebook
+S01031,C0191,2024-10-20,Organic Search,Retargeting,cpc,hubspot
+S01032,C0047,2024-10-14,Referral,Promo Blast,organic,google
+S01033,C0183,2024-10-12,Paid Search,Summer Promo,cpc,hubspot
+S01034,C0120,2024-09-21,Referral,Promo Blast,referral,bing
+S01035,C0099,2024-09-02,Email,Promo Blast,cpc,mailchimp
+S01036,C0461,2024-09-03,Email,Holiday Deals,paid,mailchimp
+S01037,C0278,2024-10-15,Email,Retargeting,paid,facebook
+S01038,C0279,2024-09-23,Social,Holiday Deals,email,referralpartner.com
+S01039,C0469,2024-10-26,Referral,FB Awareness,organic,referralpartner.com
+S01040,C0080,2024-09-29,Social,Autumn Sale,paid,mailchimp
+S01041,C0233,2024-09-01,Referral,Newsletter_Sept,cpc,google
+S01042,C0318,2024-10-25,Social,Retargeting,email,bing
+S01043,C0033,2024-10-13,Referral,Newsletter_Sept,cpc,referralpartner.com
+S01044,C0350,2024-10-02,Referral,FB Awareness,paid,mailchimp
+S01045,C0166,2024-09-27,Social,Summer Promo,organic,referralpartner.com
+S01046,C0338,2024-09-05,Organic Search,FB Awareness,cpc,google
+S01047,C0104,2024-09-07,Email,Retargeting,organic,google
+S01048,C0293,2024-10-12,Email,Holiday Deals,paid,referralpartner.com
+S01049,C0360,2024-10-08,Social,Brand Awareness,email,facebook
+S01050,C0311,2024-10-16,Organic Search,Brand Awareness,cpc,bing
+S01051,C0252,2024-10-30,Organic Search,Holiday Deals,organic,mailchimp
+S01052,C0286,2024-10-18,Email,Promo Blast,organic,referralpartner.com
+S01053,C0137,2024-10-04,Organic Search,Summer Promo,email,google
+S01054,C0484,2024-09-14,Referral,Summer Promo,organic,bing
+S01055,C0119,2024-10-05,Email,Retargeting,cpc,referralpartner.com
+S01056,C0337,2024-09-16,Referral,FB Awareness,paid,bing
+S01057,C0286,2024-09-27,Organic Search,Promo Blast,referral,bing
+S01058,C0341,2024-09-28,Organic Search,FB Awareness,cpc,referralpartner.com
+S01059,C0206,2024-10-03,Social,FB Awareness,paid,referralpartner.com
+S01060,C0227,2024-10-30,Social,Promo Blast,paid,mailchimp
+S01061,C0433,2024-09-24,Email,Newsletter_Sept,email,referralpartner.com
+S01062,C0124,2024-10-07,Referral,Retargeting,referral,referralpartner.com
+S01063,C0475,2024-10-18,Social,Promo Blast,referral,hubspot
+S01064,C0492,2024-09-26,Organic Search,Brand Awareness,email,referralpartner.com
+S01065,C0009,2024-10-04,Paid Search,Autumn Sale,organic,mailchimp
+S01066,C0114,2024-09-14,Social,Brand Awareness,email,referralpartner.com
+S01067,C0262,2024-10-06,Referral,FB Awareness,organic,google
+S01068,C0236,2024-09-23,Paid Search,FB Awareness,email,mailchimp
+S01069,C0456,2024-10-08,Paid Search,Retargeting,email,mailchimp
+S01070,C0048,2024-10-07,Email,Retargeting,organic,bing
+S01071,C0167,2024-10-21,Email,FB Awareness,referral,bing
+S01072,C0360,2024-10-07,Organic Search,Autumn Sale,organic,bing
+S01073,C0414,2024-10-07,Email,Summer Promo,organic,mailchimp
+S01074,C0179,2024-10-27,Email,Newsletter_Sept,organic,facebook
+S01075,C0383,2024-10-12,Referral,Brand Awareness,referral,google
+S01076,C0157,2024-10-04,Organic Search,Promo Blast,paid,referralpartner.com
+S01077,C0077,2024-09-21,Referral,Retargeting,cpc,google
+S01078,C0345,2024-10-17,Email,Holiday Deals,paid,referralpartner.com
+S01079,C0259,2024-09-06,Paid Search,Newsletter_Sept,email,hubspot
+S01080,C0076,2024-09-09,Social,Summer Promo,referral,referralpartner.com
+S01081,C0382,2024-09-04,Referral,Newsletter_Sept,email,google
+S01082,C0205,2024-10-03,Email,FB Awareness,cpc,hubspot
+S01083,C0287,2024-09-13,Email,Newsletter_Sept,paid,facebook
+S01084,C0288,2024-10-10,Referral,Retargeting,cpc,google
+S01085,C0137,2024-10-20,Email,Promo Blast,paid,google
+S01086,C0058,2024-10-13,Email,Newsletter_Sept,email,mailchimp
+S01087,C0098,2024-09-21,Social,Brand Awareness,email,facebook
+S01088,C0180,2024-10-10,Email,FB Awareness,referral,google
+S01089,C0474,2024-10-23,Paid Search,Retargeting,email,facebook
+S01090,C0388,2024-10-17,Organic Search,Summer Promo,organic,facebook
+S01091,C0486,2024-10-10,Paid Search,Autumn Sale,organic,mailchimp
+S01092,C0356,2024-10-22,Organic Search,Autumn Sale,referral,hubspot
+S01093,C0012,2024-09-22,Paid Search,Retargeting,cpc,referralpartner.com
+S01094,C0268,2024-10-19,Social,Holiday Deals,paid,bing
+S01095,C0073,2024-10-15,Organic Search,Newsletter_Sept,paid,bing
+S01096,C0270,2024-09-03,Social,FB Awareness,organic,mailchimp
+S01097,C0103,2024-10-21,Referral,Autumn Sale,organic,hubspot
+S01098,C0336,2024-10-31,Organic Search,Summer Promo,referral,bing
+S01099,C0139,2024-10-13,Social,Summer Promo,organic,mailchimp
+S01100,C0445,2024-10-27,Email,Retargeting,referral,referralpartner.com
+S01101,C0364,2024-09-07,Social,Holiday Deals,paid,referralpartner.com
+S01102,C0046,2024-09-12,Paid Search,Holiday Deals,paid,bing
+S01103,C0012,2024-09-03,Paid Search,Autumn Sale,email,hubspot
+S01104,C0202,2024-10-18,Paid Search,Brand Awareness,email,bing
+S01105,C0181,2024-09-23,Social,Retargeting,paid,mailchimp
+S01106,C0416,2024-09-04,Social,Newsletter_Sept,organic,referralpartner.com
+S01107,C0486,2024-09-18,Paid Search,FB Awareness,email,hubspot
+S01108,C0337,2024-09-09,Organic Search,Newsletter_Sept,paid,bing
+S01109,C0314,2024-10-26,Paid Search,Newsletter_Sept,cpc,referralpartner.com
+S01110,C0079,2024-09-28,Social,Promo Blast,referral,referralpartner.com
+S01111,C0068,2024-09-14,Paid Search,Retargeting,cpc,mailchimp
+S01112,C0353,2024-10-16,Referral,FB Awareness,referral,facebook
+S01113,C0336,2024-10-30,Referral,FB Awareness,email,google
+S01114,C0286,2024-10-05,Organic Search,FB Awareness,email,facebook
+S01115,C0373,2024-09-02,Social,Newsletter_Sept,referral,mailchimp
+S01116,C0227,2024-10-18,Social,FB Awareness,cpc,google
+S01117,C0068,2024-09-12,Organic Search,Autumn Sale,paid,referralpartner.com
+S01118,C0314,2024-09-15,Referral,Retargeting,cpc,bing
+S01119,C0014,2024-09-23,Organic Search,Holiday Deals,cpc,referralpartner.com
+S01120,C0434,2024-10-09,Email,Promo Blast,cpc,hubspot
+S01121,C0252,2024-10-01,Paid Search,FB Awareness,cpc,facebook
+S01122,C0017,2024-09-27,Organic Search,Autumn Sale,referral,facebook
+S01123,C0381,2024-10-13,Paid Search,Retargeting,organic,facebook
+S01124,C0475,2024-09-29,Referral,Holiday Deals,email,hubspot
+S01125,C0455,2024-09-16,Email,Newsletter_Sept,organic,referralpartner.com
+S01126,C0377,2024-10-23,Email,Promo Blast,referral,referralpartner.com
+S01127,C0481,2024-10-18,Referral,Brand Awareness,paid,google
+S01128,C0232,2024-09-30,Organic Search,Retargeting,paid,referralpartner.com
+S01129,C0203,2024-10-18,Organic Search,Newsletter_Sept,paid,bing
+S01130,C0493,2024-09-04,Paid Search,Autumn Sale,referral,hubspot
+S01131,C0453,2024-09-20,Social,Holiday Deals,cpc,hubspot
+S01132,C0151,2024-10-10,Organic Search,FB Awareness,referral,bing
+S01133,C0232,2024-09-06,Referral,Summer Promo,cpc,referralpartner.com
+S01134,C0481,2024-10-28,Referral,FB Awareness,referral,hubspot
+S01135,C0166,2024-09-29,Organic Search,FB Awareness,referral,referralpartner.com
+S01136,C0460,2024-10-16,Paid Search,Holiday Deals,organic,mailchimp
+S01137,C0166,2024-10-15,Paid Search,Summer Promo,organic,google
+S01138,C0362,2024-09-29,Social,Summer Promo,paid,bing
+S01139,C0197,2024-10-17,Referral,FB Awareness,referral,referralpartner.com
+S01140,C0195,2024-09-03,Paid Search,Promo Blast,paid,bing
+S01141,C0442,2024-09-10,Paid Search,FB Awareness,cpc,bing
+S01142,C0027,2024-09-27,Social,Autumn Sale,referral,mailchimp
+S01143,C0321,2024-09-12,Organic Search,FB Awareness,cpc,google
+S01144,C0319,2024-10-19,Social,Brand Awareness,referral,hubspot
+S01145,C0438,2024-10-02,Referral,Brand Awareness,paid,hubspot
+S01146,C0122,2024-09-14,Referral,Holiday Deals,referral,hubspot
+S01147,C0227,2024-09-06,Referral,Brand Awareness,cpc,referralpartner.com
+S01148,C0143,2024-10-10,Referral,Retargeting,organic,facebook
+S01149,C0076,2024-09-04,Social,Brand Awareness,cpc,google
+S01150,C0342,2024-10-07,Referral,Autumn Sale,email,google
+S01151,C0026,2024-09-07,Email,FB Awareness,cpc,bing
+S01152,C0146,2024-10-10,Referral,FB Awareness,referral,bing
+S01153,C0297,2024-09-24,Organic Search,Summer Promo,email,mailchimp
+S01154,C0189,2024-10-28,Email,Summer Promo,referral,referralpartner.com
+S01155,C0034,2024-09-19,Email,FB Awareness,organic,bing
+S01156,C0441,2024-09-18,Social,Newsletter_Sept,paid,facebook
+S01157,C0357,2024-09-14,Referral,Brand Awareness,organic,referralpartner.com
+S01158,C0374,2024-10-11,Referral,Summer Promo,referral,bing
+S01159,C0353,2024-10-09,Social,Newsletter_Sept,paid,mailchimp
+S01160,C0133,2024-10-04,Referral,Promo Blast,cpc,referralpartner.com
+S01161,C0289,2024-10-02,Referral,Holiday Deals,referral,facebook
+S01162,C0453,2024-10-10,Paid Search,Autumn Sale,cpc,google
+S01163,C0061,2024-09-02,Email,Summer Promo,cpc,referralpartner.com
+S01164,C0213,2024-09-27,Organic Search,Promo Blast,email,referralpartner.com
+S01165,C0413,2024-10-11,Paid Search,Brand Awareness,cpc,bing
+S01166,C0145,2024-09-17,Organic Search,Autumn Sale,email,referralpartner.com
+S01167,C0282,2024-09-21,Organic Search,Summer Promo,email,mailchimp
+S01168,C0203,2024-10-17,Referral,Brand Awareness,cpc,facebook
+S01169,C0170,2024-10-24,Social,Holiday Deals,referral,google
+S01170,C0331,2024-09-09,Email,FB Awareness,referral,referralpartner.com
+S01171,C0459,2024-09-22,Email,Newsletter_Sept,organic,referralpartner.com
+S01172,C0154,2024-10-07,Social,Brand Awareness,cpc,referralpartner.com
+S01173,C0351,2024-09-22,Social,Summer Promo,cpc,mailchimp
+S01174,C0431,2024-09-02,Social,Newsletter_Sept,paid,facebook
+S01175,C0293,2024-10-09,Email,FB Awareness,paid,google
+S01176,C0443,2024-10-21,Social,Promo Blast,organic,mailchimp
+S01177,C0212,2024-09-06,Email,Retargeting,email,hubspot
+S01178,C0425,2024-10-31,Social,Retargeting,paid,mailchimp
+S01179,C0090,2024-09-08,Social,Brand Awareness,cpc,google
+S01180,C0228,2024-10-03,Organic Search,Holiday Deals,paid,facebook
+S01181,C0098,2024-09-22,Email,Autumn Sale,email,facebook
+S01182,C0394,2024-10-26,Organic Search,FB Awareness,cpc,bing
+S01183,C0019,2024-09-30,Email,Summer Promo,organic,mailchimp
+S01184,C0478,2024-09-03,Referral,Summer Promo,email,hubspot
+S01185,C0456,2024-09-03,Organic Search,Autumn Sale,organic,referralpartner.com
+S01186,C0389,2024-09-20,Paid Search,Promo Blast,cpc,facebook
+S01187,C0147,2024-09-18,Referral,Promo Blast,referral,bing
+S01188,C0061,2024-09-18,Paid Search,FB Awareness,email,google
+S01189,C0008,2024-10-10,Referral,Summer Promo,cpc,referralpartner.com
+S01190,C0180,2024-10-06,Social,Autumn Sale,cpc,bing
+S01191,C0412,2024-09-19,Referral,Retargeting,cpc,google
+S01192,C0160,2024-10-10,Social,Holiday Deals,organic,facebook
+S01193,C0015,2024-10-01,Organic Search,Summer Promo,referral,google
+S01194,C0045,2024-09-28,Email,FB Awareness,paid,referralpartner.com
+S01195,C0323,2024-10-24,Email,Promo Blast,email,mailchimp
+S01196,C0419,2024-09-13,Referral,Summer Promo,referral,referralpartner.com
+S01197,C0068,2024-09-06,Email,Summer Promo,referral,mailchimp
+S01198,C0351,2024-10-12,Email,Holiday Deals,cpc,facebook
+S01199,C0074,2024-10-26,Referral,Autumn Sale,email,hubspot
+S01200,C0094,2024-10-15,Social,Promo Blast,referral,hubspot
+S01201,C0016,2024-09-05,Email,Summer Promo,email,hubspot
+S01202,C0237,2024-10-25,Paid Search,Autumn Sale,email,referralpartner.com
+S01203,C0295,2024-09-09,Referral,Summer Promo,referral,bing
+S01204,C0408,2024-09-07,Social,Summer Promo,email,referralpartner.com
+S01205,C0237,2024-09-26,Referral,Newsletter_Sept,cpc,referralpartner.com
+S01206,C0125,2024-10-06,Paid Search,Holiday Deals,referral,google
+S01207,C0175,2024-09-14,Referral,Newsletter_Sept,referral,referralpartner.com
+S01208,C0404,2024-09-22,Referral,Retargeting,cpc,bing
+S01209,C0343,2024-09-05,Referral,Holiday Deals,organic,referralpartner.com
+S01210,C0306,2024-09-30,Social,Summer Promo,referral,facebook
+S01211,C0158,2024-09-26,Organic Search,Summer Promo,paid,hubspot
+S01212,C0168,2024-10-02,Organic Search,Summer Promo,cpc,facebook
+S01213,C0455,2024-10-08,Organic Search,FB Awareness,cpc,hubspot
+S01214,C0273,2024-09-19,Email,Holiday Deals,cpc,facebook
+S01215,C0349,2024-10-27,Social,Autumn Sale,paid,bing
+S01216,C0156,2024-10-29,Email,Promo Blast,organic,referralpartner.com
+S01217,C0005,2024-10-10,Referral,Newsletter_Sept,cpc,mailchimp
+S01218,C0032,2024-09-24,Referral,Brand Awareness,organic,bing
+S01219,C0287,2024-10-23,Social,Summer Promo,email,google
+S01220,C0121,2024-09-28,Referral,Newsletter_Sept,email,bing
+S01221,C0196,2024-09-26,Email,Newsletter_Sept,paid,facebook
+S01222,C0340,2024-09-12,Email,FB Awareness,cpc,referralpartner.com
+S01223,C0197,2024-10-24,Social,Newsletter_Sept,cpc,mailchimp
+S01224,C0447,2024-10-13,Paid Search,FB Awareness,organic,google
+S01225,C0332,2024-09-02,Paid Search,Holiday Deals,referral,facebook
+S01226,C0044,2024-09-09,Email,Holiday Deals,paid,hubspot
+S01227,C0320,2024-09-12,Email,Newsletter_Sept,paid,hubspot
+S01228,C0197,2024-09-23,Paid Search,FB Awareness,referral,referralpartner.com
+S01229,C0004,2024-10-07,Email,Retargeting,paid,mailchimp
+S01230,C0211,2024-10-30,Referral,Promo Blast,organic,google
+S01231,C0291,2024-10-01,Social,Summer Promo,paid,hubspot
+S01232,C0493,2024-10-15,Organic Search,FB Awareness,paid,mailchimp
+S01233,C0239,2024-10-04,Organic Search,Summer Promo,cpc,hubspot
+S01234,C0323,2024-10-18,Organic Search,Autumn Sale,paid,google
+S01235,C0463,2024-09-22,Referral,Brand Awareness,referral,hubspot
+S01236,C0263,2024-10-28,Email,Promo Blast,referral,mailchimp
+S01237,C0492,2024-10-22,Social,Autumn Sale,cpc,google
+S01238,C0356,2024-10-30,Referral,Autumn Sale,paid,mailchimp
+S01239,C0032,2024-10-11,Email,FB Awareness,paid,google
+S01240,C0337,2024-09-19,Referral,Brand Awareness,email,hubspot
+S01241,C0043,2024-09-09,Referral,Summer Promo,email,mailchimp
+S01242,C0068,2024-10-10,Social,Autumn Sale,email,google
+S01243,C0380,2024-09-08,Referral,FB Awareness,paid,bing
+S01244,C0078,2024-10-13,Email,Promo Blast,cpc,mailchimp
+S01245,C0401,2024-10-15,Paid Search,Holiday Deals,cpc,referralpartner.com
+S01246,C0442,2024-09-03,Social,Summer Promo,cpc,referralpartner.com
+S01247,C0479,2024-10-23,Paid Search,Holiday Deals,referral,hubspot
+S01248,C0122,2024-10-13,Email,FB Awareness,cpc,referralpartner.com
+S01249,C0376,2024-10-24,Social,Brand Awareness,email,google
+S01250,C0027,2024-09-11,Email,Newsletter_Sept,referral,mailchimp
+S01251,C0244,2024-10-18,Referral,Retargeting,referral,bing
+S01252,C0362,2024-09-25,Email,Autumn Sale,cpc,referralpartner.com
+S01253,C0446,2024-09-28,Organic Search,Autumn Sale,referral,hubspot
+S01254,C0348,2024-09-21,Referral,Brand Awareness,organic,referralpartner.com
+S01255,C0327,2024-09-23,Email,Autumn Sale,email,mailchimp
+S01256,C0137,2024-10-22,Organic Search,Autumn Sale,paid,hubspot
+S01257,C0237,2024-10-20,Paid Search,Retargeting,paid,mailchimp
+S01258,C0347,2024-10-15,Paid Search,Promo Blast,paid,google
+S01259,C0345,2024-09-01,Organic Search,Brand Awareness,referral,google
+S01260,C0269,2024-09-07,Email,Promo Blast,cpc,bing
+S01261,C0146,2024-09-17,Paid Search,Brand Awareness,organic,referralpartner.com
+S01262,C0048,2024-09-04,Referral,Retargeting,paid,bing
+S01263,C0063,2024-10-16,Organic Search,Summer Promo,paid,facebook
+S01264,C0193,2024-10-13,Referral,FB Awareness,organic,bing
+S01265,C0095,2024-09-17,Social,Holiday Deals,organic,bing
+S01266,C0233,2024-10-30,Social,Newsletter_Sept,email,mailchimp
+S01267,C0083,2024-10-20,Organic Search,Autumn Sale,organic,hubspot
+S01268,C0199,2024-09-22,Organic Search,Autumn Sale,email,facebook
+S01269,C0226,2024-09-05,Email,Retargeting,paid,hubspot
+S01270,C0092,2024-10-12,Email,Summer Promo,cpc,referralpartner.com
+S01271,C0394,2024-09-28,Paid Search,Summer Promo,referral,bing
+S01272,C0133,2024-09-07,Organic Search,Summer Promo,organic,referralpartner.com
+S01273,C0373,2024-09-17,Email,Brand Awareness,referral,facebook
+S01274,C0335,2024-10-11,Organic Search,Brand Awareness,referral,mailchimp
+S01275,C0078,2024-10-15,Social,Newsletter_Sept,paid,google
+S01276,C0264,2024-10-16,Email,Holiday Deals,referral,hubspot
+S01277,C0433,2024-10-17,Organic Search,Retargeting,organic,hubspot
+S01278,C0489,2024-10-15,Email,Summer Promo,paid,referralpartner.com
+S01279,C0479,2024-09-23,Social,Autumn Sale,referral,google
+S01280,C0324,2024-10-12,Organic Search,Promo Blast,paid,mailchimp
+S01281,C0042,2024-10-24,Email,Autumn Sale,cpc,facebook
+S01282,C0284,2024-09-03,Email,Retargeting,email,bing
+S01283,C0200,2024-10-28,Organic Search,Promo Blast,referral,google
+S01284,C0454,2024-10-11,Email,Retargeting,cpc,google
+S01285,C0099,2024-09-02,Referral,Retargeting,referral,hubspot
+S01286,C0033,2024-10-21,Referral,Autumn Sale,referral,referralpartner.com
+S01287,C0495,2024-10-24,Email,Brand Awareness,organic,mailchimp
+S01288,C0029,2024-09-22,Organic Search,Newsletter_Sept,organic,facebook
+S01289,C0414,2024-10-12,Referral,Holiday Deals,paid,facebook
+S01290,C0380,2024-10-08,Paid Search,Summer Promo,organic,bing
+S01291,C0073,2024-10-02,Organic Search,Holiday Deals,paid,google
+S01292,C0125,2024-10-15,Paid Search,Brand Awareness,cpc,bing
+S01293,C0026,2024-10-28,Social,Summer Promo,referral,referralpartner.com
+S01294,C0088,2024-10-24,Referral,Summer Promo,organic,google
+S01295,C0255,2024-10-09,Referral,Retargeting,organic,facebook
+S01296,C0219,2024-09-22,Email,Promo Blast,organic,bing
+S01297,C0295,2024-10-05,Paid Search,Promo Blast,cpc,google
+S01298,C0304,2024-09-12,Social,Summer Promo,organic,mailchimp
+S01299,C0073,2024-10-19,Email,FB Awareness,email,referralpartner.com
+S01300,C0085,2024-09-29,Paid Search,Brand Awareness,cpc,google
+S01301,C0406,2024-10-25,Referral,Newsletter_Sept,cpc,google
+S01302,C0451,2024-10-02,Organic Search,Brand Awareness,organic,facebook
+S01303,C0475,2024-09-06,Referral,Autumn Sale,referral,bing
+S01304,C0414,2024-10-21,Email,FB Awareness,cpc,facebook
+S01305,C0328,2024-09-18,Referral,Holiday Deals,referral,facebook
+S01306,C0481,2024-09-12,Referral,Brand Awareness,paid,facebook
+S01307,C0368,2024-10-02,Referral,Summer Promo,email,mailchimp
+S01308,C0215,2024-09-01,Referral,Retargeting,cpc,google
+S01309,C0272,2024-09-07,Referral,Promo Blast,paid,referralpartner.com
+S01310,C0113,2024-09-30,Paid Search,Autumn Sale,organic,facebook
+S01311,C0058,2024-10-21,Paid Search,Holiday Deals,referral,facebook
+S01312,C0082,2024-10-13,Organic Search,Brand Awareness,email,mailchimp
+S01313,C0108,2024-09-28,Social,Promo Blast,paid,hubspot
+S01314,C0023,2024-09-07,Organic Search,FB Awareness,cpc,google
+S01315,C0249,2024-10-03,Organic Search,Summer Promo,cpc,bing
+S01316,C0228,2024-10-08,Referral,Promo Blast,referral,facebook
+S01317,C0383,2024-10-14,Social,Retargeting,organic,mailchimp
+S01318,C0117,2024-09-07,Paid Search,Newsletter_Sept,cpc,hubspot
+S01319,C0457,2024-09-15,Organic Search,Holiday Deals,paid,hubspot
+S01320,C0028,2024-10-27,Email,FB Awareness,cpc,referralpartner.com
+S01321,C0233,2024-09-12,Email,Promo Blast,cpc,hubspot
+S01322,C0369,2024-09-13,Social,Autumn Sale,cpc,mailchimp
+S01323,C0066,2024-09-03,Referral,Brand Awareness,email,facebook
+S01324,C0057,2024-10-25,Email,Holiday Deals,referral,facebook
+S01325,C0390,2024-09-22,Paid Search,Autumn Sale,paid,facebook
+S01326,C0405,2024-10-21,Referral,FB Awareness,paid,referralpartner.com
+S01327,C0438,2024-09-15,Organic Search,Newsletter_Sept,paid,hubspot
+S01328,C0442,2024-09-14,Referral,Holiday Deals,referral,mailchimp
+S01329,C0008,2024-10-17,Email,Retargeting,cpc,mailchimp
+S01330,C0223,2024-10-08,Paid Search,FB Awareness,paid,google
+S01331,C0214,2024-09-03,Organic Search,Holiday Deals,paid,google
+S01332,C0218,2024-10-04,Email,Holiday Deals,organic,hubspot
+S01333,C0254,2024-09-16,Organic Search,Brand Awareness,referral,facebook
+S01334,C0068,2024-09-23,Social,Retargeting,organic,google
+S01335,C0246,2024-10-13,Social,FB Awareness,referral,referralpartner.com
+S01336,C0383,2024-10-08,Organic Search,Holiday Deals,referral,facebook
+S01337,C0448,2024-10-16,Email,FB Awareness,email,bing
+S01338,C0238,2024-10-16,Organic Search,Summer Promo,referral,bing
+S01339,C0171,2024-10-04,Organic Search,Autumn Sale,referral,mailchimp
+S01340,C0358,2024-10-31,Referral,Retargeting,organic,referralpartner.com
+S01341,C0451,2024-09-22,Organic Search,Promo Blast,organic,google
+S01342,C0197,2024-09-24,Email,Brand Awareness,email,mailchimp
+S01343,C0090,2024-10-12,Referral,Summer Promo,paid,bing
+S01344,C0397,2024-09-14,Paid Search,Promo Blast,cpc,referralpartner.com
+S01345,C0059,2024-10-12,Email,Retargeting,cpc,mailchimp
+S01346,C0181,2024-10-28,Social,Newsletter_Sept,email,google
+S01347,C0033,2024-09-24,Social,Holiday Deals,referral,referralpartner.com
+S01348,C0270,2024-10-24,Organic Search,Holiday Deals,paid,bing
+S01349,C0423,2024-10-05,Social,Holiday Deals,paid,mailchimp
+S01350,C0410,2024-10-14,Organic Search,Retargeting,referral,google
+S01351,C0042,2024-09-26,Paid Search,Autumn Sale,organic,google
+S01352,C0085,2024-09-18,Organic Search,FB Awareness,referral,facebook
+S01353,C0448,2024-09-14,Referral,Brand Awareness,email,hubspot
+S01354,C0497,2024-10-14,Referral,FB Awareness,referral,mailchimp
+S01355,C0216,2024-09-29,Organic Search,Autumn Sale,cpc,google
+S01356,C0012,2024-10-26,Paid Search,Promo Blast,referral,referralpartner.com
+S01357,C0176,2024-10-12,Social,Holiday Deals,paid,bing
+S01358,C0357,2024-10-04,Referral,Holiday Deals,referral,mailchimp
+S01359,C0291,2024-09-09,Social,FB Awareness,email,facebook
+S01360,C0248,2024-09-24,Social,Brand Awareness,cpc,mailchimp
+S01361,C0146,2024-09-30,Paid Search,FB Awareness,paid,mailchimp
+S01362,C0094,2024-09-12,Paid Search,FB Awareness,cpc,google
+S01363,C0022,2024-09-21,Referral,FB Awareness,referral,mailchimp
+S01364,C0190,2024-09-12,Paid Search,Brand Awareness,email,mailchimp
+S01365,C0076,2024-09-24,Email,FB Awareness,paid,mailchimp
+S01366,C0063,2024-10-29,Organic Search,Newsletter_Sept,referral,facebook
+S01367,C0486,2024-09-30,Social,FB Awareness,organic,bing
+S01368,C0280,2024-10-03,Social,Autumn Sale,referral,mailchimp
+S01369,C0497,2024-10-31,Referral,FB Awareness,paid,bing
+S01370,C0465,2024-10-30,Email,Promo Blast,organic,bing
+S01371,C0246,2024-10-28,Organic Search,FB Awareness,paid,google
+S01372,C0158,2024-09-02,Email,Retargeting,referral,mailchimp
+S01373,C0048,2024-09-21,Organic Search,Retargeting,paid,referralpartner.com
+S01374,C0114,2024-10-21,Social,Retargeting,organic,google
+S01375,C0276,2024-10-25,Email,Summer Promo,paid,hubspot
+S01376,C0100,2024-10-02,Social,Brand Awareness,email,hubspot
+S01377,C0076,2024-10-16,Email,Promo Blast,referral,mailchimp
+S01378,C0007,2024-09-19,Social,Promo Blast,email,hubspot
+S01379,C0448,2024-10-06,Organic Search,Retargeting,referral,bing
+S01380,C0213,2024-10-22,Email,Autumn Sale,cpc,bing
+S01381,C0497,2024-10-28,Email,Newsletter_Sept,cpc,referralpartner.com
+S01382,C0307,2024-09-06,Paid Search,Retargeting,email,hubspot
+S01383,C0445,2024-10-04,Social,Summer Promo,paid,hubspot
+S01384,C0046,2024-09-01,Email,Autumn Sale,referral,facebook
+S01385,C0285,2024-09-30,Referral,FB Awareness,cpc,facebook
+S01386,C0427,2024-09-25,Social,Holiday Deals,organic,mailchimp
+S01387,C0428,2024-10-08,Social,Holiday Deals,paid,bing
+S01388,C0238,2024-09-15,Organic Search,Brand Awareness,cpc,mailchimp
+S01389,C0154,2024-10-11,Email,Summer Promo,email,hubspot
+S01390,C0092,2024-10-02,Paid Search,Brand Awareness,organic,mailchimp
+S01391,C0253,2024-09-05,Referral,Promo Blast,paid,hubspot
+S01392,C0290,2024-09-28,Social,Holiday Deals,organic,mailchimp
+S01393,C0263,2024-10-17,Referral,Brand Awareness,email,facebook
+S01394,C0298,2024-09-04,Paid Search,Promo Blast,referral,bing
+S01395,C0070,2024-09-23,Paid Search,Brand Awareness,email,mailchimp
+S01396,C0215,2024-10-11,Social,Brand Awareness,email,mailchimp
+S01397,C0272,2024-10-11,Organic Search,Retargeting,cpc,google
+S01398,C0307,2024-10-19,Paid Search,Promo Blast,email,bing
+S01399,C0410,2024-09-20,Social,Promo Blast,organic,referralpartner.com
+S01400,C0297,2024-09-23,Paid Search,Brand Awareness,cpc,referralpartner.com
+S01401,C0145,2024-09-24,Email,Newsletter_Sept,email,facebook
+S01402,C0053,2024-09-14,Paid Search,Retargeting,cpc,referralpartner.com
+S01403,C0315,2024-10-15,Referral,Summer Promo,referral,hubspot
+S01404,C0470,2024-09-05,Organic Search,FB Awareness,organic,hubspot
+S01405,C0179,2024-09-20,Social,FB Awareness,referral,referralpartner.com
+S01406,C0268,2024-10-19,Social,FB Awareness,email,google
+S01407,C0382,2024-10-23,Organic Search,Retargeting,cpc,bing
+S01408,C0073,2024-10-15,Paid Search,Autumn Sale,cpc,facebook
+S01409,C0067,2024-09-06,Email,Summer Promo,organic,google
+S01410,C0397,2024-10-01,Email,Brand Awareness,cpc,google
+S01411,C0017,2024-10-21,Referral,Brand Awareness,referral,google
+S01412,C0466,2024-09-17,Organic Search,Summer Promo,email,bing
+S01413,C0006,2024-10-19,Organic Search,Summer Promo,paid,facebook
+S01414,C0301,2024-10-28,Paid Search,FB Awareness,email,google
+S01415,C0047,2024-09-10,Social,Promo Blast,email,facebook
+S01416,C0438,2024-10-03,Referral,Retargeting,paid,referralpartner.com
+S01417,C0035,2024-09-07,Referral,Brand Awareness,paid,facebook
+S01418,C0367,2024-09-13,Social,FB Awareness,paid,google
+S01419,C0499,2024-10-17,Organic Search,Retargeting,paid,bing
+S01420,C0244,2024-09-24,Referral,FB Awareness,referral,bing
+S01421,C0491,2024-09-07,Paid Search,Promo Blast,referral,hubspot
+S01422,C0110,2024-10-03,Paid Search,Newsletter_Sept,organic,mailchimp
+S01423,C0064,2024-09-30,Organic Search,FB Awareness,referral,mailchimp
+S01424,C0361,2024-09-19,Referral,Brand Awareness,organic,mailchimp
+S01425,C0253,2024-09-08,Email,Autumn Sale,referral,referralpartner.com
+S01426,C0377,2024-09-20,Email,Retargeting,paid,hubspot
+S01427,C0149,2024-10-25,Email,Retargeting,organic,hubspot
+S01428,C0481,2024-10-14,Social,FB Awareness,organic,bing
+S01429,C0252,2024-10-14,Organic Search,Newsletter_Sept,referral,referralpartner.com
+S01430,C0338,2024-10-14,Organic Search,Summer Promo,cpc,hubspot
+S01431,C0206,2024-10-15,Referral,Summer Promo,cpc,google
+S01432,C0187,2024-09-13,Social,Retargeting,paid,hubspot
+S01433,C0063,2024-09-15,Email,Holiday Deals,email,bing
+S01434,C0393,2024-10-08,Referral,Autumn Sale,referral,mailchimp
+S01435,C0244,2024-10-13,Referral,Newsletter_Sept,referral,referralpartner.com
+S01436,C0143,2024-09-10,Email,Summer Promo,organic,mailchimp
+S01437,C0251,2024-10-02,Paid Search,FB Awareness,organic,google
+S01438,C0378,2024-09-04,Organic Search,Holiday Deals,organic,facebook
+S01439,C0196,2024-10-09,Social,FB Awareness,email,referralpartner.com
+S01440,C0320,2024-09-07,Organic Search,Holiday Deals,referral,facebook
+S01441,C0151,2024-10-13,Email,Holiday Deals,paid,mailchimp
+S01442,C0278,2024-09-22,Referral,Brand Awareness,organic,hubspot
+S01443,C0451,2024-10-29,Organic Search,Newsletter_Sept,referral,mailchimp
+S01444,C0437,2024-09-25,Email,Holiday Deals,organic,google
+S01445,C0091,2024-10-06,Social,FB Awareness,referral,hubspot
+S01446,C0069,2024-09-20,Email,Holiday Deals,organic,referralpartner.com
+S01447,C0346,2024-10-02,Referral,Holiday Deals,referral,referralpartner.com
+S01448,C0438,2024-09-11,Referral,Brand Awareness,referral,mailchimp
+S01449,C0254,2024-10-08,Email,Promo Blast,email,mailchimp
+S01450,C0032,2024-09-02,Referral,Brand Awareness,cpc,mailchimp
+S01451,C0179,2024-10-22,Referral,Brand Awareness,email,hubspot
+S01452,C0050,2024-09-28,Social,Promo Blast,referral,mailchimp
+S01453,C0029,2024-10-13,Paid Search,Retargeting,cpc,bing
+S01454,C0160,2024-10-08,Organic Search,Summer Promo,email,google
+S01455,C0173,2024-09-11,Organic Search,Promo Blast,organic,hubspot
+S01456,C0337,2024-10-26,Email,Newsletter_Sept,email,google
+S01457,C0357,2024-10-01,Referral,Brand Awareness,email,hubspot
+S01458,C0293,2024-09-25,Social,Summer Promo,referral,google
+S01459,C0354,2024-10-14,Paid Search,Promo Blast,referral,referralpartner.com
+S01460,C0416,2024-10-19,Social,FB Awareness,paid,mailchimp
+S01461,C0187,2024-09-28,Paid Search,Holiday Deals,organic,referralpartner.com
+S01462,C0110,2024-09-19,Social,Brand Awareness,email,referralpartner.com
+S01463,C0206,2024-10-22,Paid Search,Summer Promo,paid,google
+S01464,C0304,2024-09-22,Social,Summer Promo,paid,referralpartner.com
+S01465,C0244,2024-09-28,Paid Search,Promo Blast,organic,bing
+S01466,C0422,2024-09-20,Referral,Autumn Sale,referral,bing
+S01467,C0277,2024-09-21,Paid Search,Newsletter_Sept,referral,mailchimp
+S01468,C0320,2024-10-03,Email,FB Awareness,organic,bing
+S01469,C0361,2024-10-04,Paid Search,Holiday Deals,cpc,bing
+S01470,C0493,2024-10-23,Email,Autumn Sale,paid,referralpartner.com
+S01471,C0437,2024-10-20,Email,Brand Awareness,paid,facebook
+S01472,C0187,2024-09-30,Paid Search,Retargeting,cpc,bing
+S01473,C0351,2024-10-19,Social,Newsletter_Sept,referral,mailchimp
+S01474,C0441,2024-10-24,Organic Search,Retargeting,referral,mailchimp
+S01475,C0422,2024-09-19,Paid Search,Autumn Sale,paid,facebook
+S01476,C0208,2024-09-16,Organic Search,FB Awareness,cpc,google
+S01477,C0126,2024-10-22,Social,Holiday Deals,referral,referralpartner.com
+S01478,C0224,2024-09-28,Organic Search,Retargeting,cpc,mailchimp
+S01479,C0070,2024-09-02,Social,Autumn Sale,paid,facebook
+S01480,C0330,2024-10-25,Organic Search,Holiday Deals,organic,google
+S01481,C0441,2024-10-28,Organic Search,Promo Blast,paid,mailchimp
+S01482,C0444,2024-09-05,Email,Promo Blast,organic,hubspot
+S01483,C0483,2024-10-24,Paid Search,Retargeting,organic,referralpartner.com
+S01484,C0377,2024-10-03,Organic Search,Autumn Sale,referral,google
+S01485,C0122,2024-10-09,Organic Search,Promo Blast,email,referralpartner.com
+S01486,C0378,2024-09-25,Paid Search,Newsletter_Sept,cpc,facebook
+S01487,C0055,2024-09-12,Paid Search,Autumn Sale,referral,hubspot
+S01488,C0131,2024-10-26,Referral,Brand Awareness,referral,referralpartner.com
+S01489,C0192,2024-10-15,Organic Search,Promo Blast,paid,hubspot
+S01490,C0244,2024-10-14,Paid Search,Autumn Sale,cpc,mailchimp
+S01491,C0244,2024-10-16,Social,Autumn Sale,organic,bing
+S01492,C0496,2024-10-28,Referral,Brand Awareness,organic,bing
+S01493,C0470,2024-10-21,Paid Search,Autumn Sale,paid,hubspot
+S01494,C0159,2024-10-11,Social,Summer Promo,paid,facebook
+S01495,C0440,2024-09-29,Email,Brand Awareness,referral,mailchimp
+S01496,C0155,2024-09-06,Paid Search,Autumn Sale,cpc,facebook
+S01497,C0469,2024-09-29,Social,Newsletter_Sept,organic,mailchimp
+S01498,C0444,2024-09-06,Email,Holiday Deals,referral,mailchimp
+S01499,C0368,2024-09-28,Organic Search,FB Awareness,email,referralpartner.com
+S01500,C0034,2024-09-23,Email,Promo Blast,referral,bing
+S01501,C0015,2024-10-19,Organic Search,FB Awareness,referral,bing
+S01502,C0070,2024-09-01,Email,Retargeting,email,mailchimp
+S01503,C0295,2024-09-06,Organic Search,FB Awareness,cpc,referralpartner.com
+S01504,C0366,2024-10-20,Paid Search,Newsletter_Sept,email,hubspot
+S01505,C0245,2024-10-26,Paid Search,Autumn Sale,cpc,bing
+S01506,C0304,2024-10-23,Social,Autumn Sale,cpc,google
+S01507,C0213,2024-09-24,Paid Search,Newsletter_Sept,referral,referralpartner.com
+S01508,C0115,2024-09-02,Organic Search,Retargeting,organic,hubspot
+S01509,C0102,2024-09-17,Paid Search,Brand Awareness,referral,referralpartner.com
+S01510,C0220,2024-10-09,Social,FB Awareness,organic,mailchimp
+S01511,C0088,2024-10-31,Referral,Summer Promo,organic,bing
+S01512,C0270,2024-09-28,Email,Holiday Deals,organic,facebook
+S01513,C0366,2024-09-14,Paid Search,Autumn Sale,email,bing
+S01514,C0254,2024-09-25,Paid Search,Newsletter_Sept,cpc,referralpartner.com
+S01515,C0111,2024-10-23,Social,Retargeting,referral,facebook
+S01516,C0210,2024-10-21,Paid Search,Brand Awareness,email,mailchimp
+S01517,C0121,2024-10-10,Email,Retargeting,email,referralpartner.com
+S01518,C0351,2024-10-12,Email,Summer Promo,organic,hubspot
+S01519,C0069,2024-10-26,Social,Newsletter_Sept,cpc,bing
+S01520,C0197,2024-10-16,Email,Autumn Sale,organic,google
+S01521,C0286,2024-09-04,Organic Search,Promo Blast,cpc,hubspot
+S01522,C0466,2024-09-23,Referral,Brand Awareness,organic,mailchimp
+S01523,C0259,2024-10-10,Email,Autumn Sale,referral,bing
+S01524,C0190,2024-09-09,Referral,Brand Awareness,paid,facebook
+S01525,C0134,2024-09-11,Referral,Holiday Deals,email,hubspot
+S01526,C0068,2024-09-06,Social,Newsletter_Sept,cpc,mailchimp
+S01527,C0060,2024-09-21,Organic Search,FB Awareness,referral,mailchimp
+S01528,C0383,2024-09-24,Email,Autumn Sale,email,referralpartner.com
+S01529,C0425,2024-10-19,Social,Promo Blast,referral,facebook
+S01530,C0162,2024-10-18,Email,FB Awareness,paid,bing
+S01531,C0326,2024-10-22,Email,Brand Awareness,cpc,facebook
+S01532,C0028,2024-09-15,Paid Search,Brand Awareness,referral,mailchimp
+S01533,C0084,2024-10-16,Email,Newsletter_Sept,organic,hubspot
+S01534,C0021,2024-09-29,Social,Holiday Deals,referral,hubspot
+S01535,C0058,2024-10-25,Paid Search,Summer Promo,email,google
+S01536,C0105,2024-10-26,Social,FB Awareness,cpc,bing
+S01537,C0261,2024-10-23,Social,Retargeting,paid,google
+S01538,C0270,2024-10-20,Referral,FB Awareness,referral,google
+S01539,C0127,2024-10-20,Email,Summer Promo,email,google
+S01540,C0146,2024-10-14,Organic Search,Newsletter_Sept,email,referralpartner.com
+S01541,C0476,2024-10-31,Organic Search,Promo Blast,cpc,google
+S01542,C0042,2024-09-30,Email,Holiday Deals,email,referralpartner.com
+S01543,C0337,2024-09-01,Social,Brand Awareness,paid,hubspot
+S01544,C0167,2024-10-31,Referral,FB Awareness,cpc,google
+S01545,C0411,2024-10-12,Social,Promo Blast,organic,bing
+S01546,C0037,2024-10-06,Referral,Newsletter_Sept,organic,hubspot
+S01547,C0131,2024-09-12,Paid Search,Newsletter_Sept,organic,google
+S01548,C0437,2024-09-14,Paid Search,Newsletter_Sept,referral,mailchimp
+S01549,C0332,2024-10-19,Paid Search,Summer Promo,email,hubspot
+S01550,C0411,2024-09-28,Social,FB Awareness,email,bing
+S01551,C0050,2024-10-24,Social,Retargeting,referral,hubspot
+S01552,C0454,2024-09-25,Email,Autumn Sale,paid,referralpartner.com
+S01553,C0217,2024-09-06,Email,Promo Blast,paid,facebook
+S01554,C0223,2024-10-11,Email,Summer Promo,organic,referralpartner.com
+S01555,C0175,2024-09-30,Paid Search,FB Awareness,referral,referralpartner.com
+S01556,C0323,2024-10-12,Referral,Summer Promo,email,hubspot
+S01557,C0224,2024-09-06,Email,Autumn Sale,cpc,facebook
+S01558,C0351,2024-10-28,Social,Retargeting,paid,hubspot
+S01559,C0152,2024-10-07,Organic Search,Summer Promo,organic,referralpartner.com
+S01560,C0056,2024-10-03,Email,Newsletter_Sept,organic,hubspot
+S01561,C0339,2024-10-17,Referral,Autumn Sale,email,mailchimp
+S01562,C0300,2024-09-06,Referral,Brand Awareness,organic,bing
+S01563,C0339,2024-09-30,Paid Search,FB Awareness,referral,google
+S01564,C0043,2024-09-27,Social,Promo Blast,paid,bing
+S01565,C0233,2024-10-19,Email,Autumn Sale,email,facebook
+S01566,C0109,2024-09-12,Organic Search,Autumn Sale,organic,hubspot
+S01567,C0274,2024-09-02,Organic Search,Newsletter_Sept,organic,google
+S01568,C0088,2024-10-12,Email,Holiday Deals,referral,bing
+S01569,C0495,2024-10-18,Referral,Holiday Deals,email,referralpartner.com
+S01570,C0417,2024-10-10,Social,Newsletter_Sept,email,google
+S01571,C0065,2024-09-09,Organic Search,Retargeting,organic,google
+S01572,C0357,2024-09-13,Organic Search,Retargeting,referral,bing
+S01573,C0075,2024-10-12,Paid Search,Newsletter_Sept,paid,facebook
+S01574,C0045,2024-09-20,Email,FB Awareness,referral,hubspot
+S01575,C0012,2024-09-08,Paid Search,FB Awareness,referral,hubspot
+S01576,C0242,2024-09-02,Email,Retargeting,cpc,mailchimp
+S01577,C0292,2024-10-24,Email,Brand Awareness,email,google
+S01578,C0053,2024-10-11,Email,Newsletter_Sept,referral,bing
+S01579,C0297,2024-10-09,Referral,Autumn Sale,organic,hubspot
+S01580,C0205,2024-10-02,Referral,Holiday Deals,cpc,bing
+S01581,C0032,2024-10-04,Organic Search,Newsletter_Sept,paid,mailchimp
+S01582,C0284,2024-09-05,Social,Newsletter_Sept,referral,google
+S01583,C0254,2024-10-10,Social,Holiday Deals,referral,google
+S01584,C0083,2024-09-19,Paid Search,Holiday Deals,email,hubspot
+S01585,C0119,2024-10-03,Paid Search,Promo Blast,paid,bing
+S01586,C0337,2024-09-30,Paid Search,Autumn Sale,referral,hubspot
+S01587,C0427,2024-10-31,Social,Holiday Deals,cpc,referralpartner.com
+S01588,C0107,2024-09-19,Organic Search,Holiday Deals,cpc,facebook
+S01589,C0103,2024-09-11,Referral,Holiday Deals,organic,hubspot
+S01590,C0483,2024-10-02,Social,Retargeting,cpc,referralpartner.com
+S01591,C0025,2024-09-02,Social,Autumn Sale,email,bing
+S01592,C0082,2024-09-12,Referral,Brand Awareness,organic,mailchimp
+S01593,C0221,2024-09-08,Referral,Retargeting,organic,referralpartner.com
+S01594,C0115,2024-10-02,Social,Promo Blast,email,google
+S01595,C0395,2024-10-27,Referral,Autumn Sale,cpc,bing
+S01596,C0448,2024-10-03,Referral,Summer Promo,organic,hubspot
+S01597,C0410,2024-09-30,Organic Search,Summer Promo,paid,referralpartner.com
+S01598,C0401,2024-10-25,Organic Search,Brand Awareness,paid,google
+S01599,C0086,2024-10-11,Organic Search,Retargeting,email,facebook
+S01600,C0373,2024-09-19,Email,Holiday Deals,organic,facebook
+S01601,C0332,2024-09-24,Social,FB Awareness,organic,facebook
+S01602,C0225,2024-09-27,Organic Search,Retargeting,referral,mailchimp
+S01603,C0147,2024-10-03,Paid Search,Summer Promo,email,mailchimp
+S01604,C0367,2024-10-19,Email,Promo Blast,cpc,facebook
+S01605,C0386,2024-10-19,Referral,Newsletter_Sept,cpc,facebook
+S01606,C0411,2024-09-28,Email,Newsletter_Sept,referral,referralpartner.com
+S01607,C0407,2024-10-14,Social,Brand Awareness,referral,facebook
+S01608,C0395,2024-09-01,Referral,Summer Promo,organic,mailchimp
+S01609,C0162,2024-09-26,Paid Search,Newsletter_Sept,organic,hubspot
+S01610,C0389,2024-09-03,Paid Search,Brand Awareness,paid,mailchimp
+S01611,C0215,2024-09-26,Referral,Autumn Sale,email,mailchimp
+S01612,C0005,2024-10-23,Social,FB Awareness,referral,hubspot
+S01613,C0330,2024-09-14,Referral,Holiday Deals,email,bing
+S01614,C0208,2024-10-20,Paid Search,Autumn Sale,organic,google
+S01615,C0276,2024-09-22,Email,FB Awareness,paid,referralpartner.com
+S01616,C0146,2024-09-14,Organic Search,Autumn Sale,paid,mailchimp
+S01617,C0388,2024-10-11,Paid Search,Brand Awareness,organic,referralpartner.com
+S01618,C0304,2024-09-17,Paid Search,Autumn Sale,referral,referralpartner.com
+S01619,C0057,2024-10-17,Organic Search,Promo Blast,email,bing
+S01620,C0260,2024-09-23,Organic Search,Brand Awareness,organic,hubspot
+S01621,C0153,2024-10-07,Organic Search,Holiday Deals,email,facebook
+S01622,C0413,2024-10-18,Referral,Retargeting,email,mailchimp
+S01623,C0146,2024-10-13,Referral,FB Awareness,referral,referralpartner.com
+S01624,C0378,2024-09-16,Organic Search,Promo Blast,paid,referralpartner.com
+S01625,C0099,2024-10-23,Social,Holiday Deals,organic,facebook
+S01626,C0365,2024-09-28,Email,Summer Promo,organic,google
+S01627,C0218,2024-10-27,Paid Search,Holiday Deals,cpc,hubspot
+S01628,C0040,2024-09-24,Referral,Newsletter_Sept,paid,referralpartner.com
+S01629,C0266,2024-10-20,Email,Autumn Sale,paid,hubspot
+S01630,C0326,2024-09-28,Email,Holiday Deals,referral,facebook
+S01631,C0074,2024-10-03,Paid Search,Holiday Deals,referral,facebook
+S01632,C0496,2024-10-16,Referral,Summer Promo,cpc,hubspot
+S01633,C0243,2024-09-03,Paid Search,Promo Blast,organic,referralpartner.com
+S01634,C0437,2024-09-27,Organic Search,Summer Promo,email,referralpartner.com
+S01635,C0149,2024-09-03,Referral,FB Awareness,organic,mailchimp
+S01636,C0157,2024-09-24,Social,Autumn Sale,referral,google
+S01637,C0406,2024-09-10,Paid Search,Newsletter_Sept,organic,mailchimp
+S01638,C0456,2024-09-19,Paid Search,FB Awareness,referral,google
+S01639,C0063,2024-10-06,Social,Summer Promo,organic,hubspot
+S01640,C0247,2024-10-07,Social,Holiday Deals,email,hubspot
+S01641,C0244,2024-10-24,Referral,FB Awareness,cpc,referralpartner.com
+S01642,C0326,2024-09-30,Email,Holiday Deals,cpc,bing
+S01643,C0167,2024-09-06,Referral,Newsletter_Sept,referral,facebook
+S01644,C0461,2024-09-26,Social,Brand Awareness,referral,bing
+S01645,C0143,2024-10-12,Organic Search,FB Awareness,organic,referralpartner.com
+S01646,C0323,2024-10-21,Social,Summer Promo,paid,google
+S01647,C0099,2024-10-10,Referral,Brand Awareness,paid,referralpartner.com
+S01648,C0097,2024-10-19,Email,Brand Awareness,organic,bing
+S01649,C0480,2024-10-05,Paid Search,Brand Awareness,email,facebook
+S01650,C0126,2024-10-24,Referral,Holiday Deals,organic,referralpartner.com
+S01651,C0311,2024-09-21,Email,Brand Awareness,referral,google
+S01652,C0175,2024-09-28,Paid Search,Newsletter_Sept,organic,referralpartner.com
+S01653,C0163,2024-09-25,Social,Summer Promo,organic,google
+S01654,C0278,2024-09-11,Social,FB Awareness,cpc,mailchimp
+S01655,C0394,2024-09-06,Paid Search,Autumn Sale,referral,bing
+S01656,C0087,2024-09-04,Referral,Promo Blast,cpc,google
+S01657,C0366,2024-09-04,Social,Newsletter_Sept,organic,mailchimp
+S01658,C0073,2024-09-27,Social,Autumn Sale,referral,google
+S01659,C0027,2024-09-13,Paid Search,Retargeting,referral,referralpartner.com
+S01660,C0386,2024-10-03,Email,Summer Promo,email,google
+S01661,C0163,2024-09-30,Referral,Newsletter_Sept,organic,hubspot
+S01662,C0015,2024-09-27,Paid Search,Brand Awareness,email,referralpartner.com
+S01663,C0494,2024-10-08,Organic Search,Retargeting,paid,bing
+S01664,C0403,2024-09-09,Social,Newsletter_Sept,referral,google
+S01665,C0434,2024-10-11,Referral,Retargeting,cpc,mailchimp
+S01666,C0277,2024-09-11,Paid Search,Newsletter_Sept,paid,hubspot
+S01667,C0022,2024-09-01,Email,Autumn Sale,cpc,google
+S01668,C0031,2024-10-30,Email,Autumn Sale,paid,mailchimp
+S01669,C0430,2024-10-14,Email,Promo Blast,cpc,referralpartner.com
+S01670,C0431,2024-10-03,Social,Brand Awareness,cpc,bing
+S01671,C0274,2024-10-07,Organic Search,Autumn Sale,organic,hubspot
+S01672,C0358,2024-09-08,Paid Search,Autumn Sale,referral,facebook
+S01673,C0313,2024-10-03,Social,Promo Blast,email,bing
+S01674,C0232,2024-09-18,Paid Search,Promo Blast,email,facebook
+S01675,C0236,2024-10-09,Social,Brand Awareness,cpc,bing
+S01676,C0473,2024-09-01,Referral,Holiday Deals,organic,google
+S01677,C0345,2024-09-12,Email,Holiday Deals,referral,referralpartner.com
+S01678,C0042,2024-10-21,Organic Search,Brand Awareness,referral,bing
+S01679,C0064,2024-09-23,Email,Promo Blast,referral,facebook
+S01680,C0430,2024-10-20,Organic Search,Summer Promo,referral,mailchimp
+S01681,C0480,2024-09-13,Email,Brand Awareness,cpc,bing
+S01682,C0011,2024-10-19,Social,Promo Blast,cpc,google
+S01683,C0418,2024-10-10,Social,Retargeting,cpc,hubspot
+S01684,C0496,2024-09-24,Organic Search,Autumn Sale,referral,bing
+S01685,C0362,2024-10-09,Paid Search,Brand Awareness,cpc,bing
+S01686,C0203,2024-09-08,Social,Holiday Deals,cpc,referralpartner.com
+S01687,C0100,2024-10-13,Referral,FB Awareness,organic,referralpartner.com
+S01688,C0066,2024-10-18,Organic Search,FB Awareness,email,referralpartner.com
+S01689,C0439,2024-09-15,Referral,Autumn Sale,cpc,bing
+S01690,C0012,2024-10-15,Referral,Autumn Sale,paid,hubspot
+S01691,C0002,2024-10-31,Email,Brand Awareness,email,hubspot
+S01692,C0433,2024-09-27,Social,Summer Promo,paid,hubspot
+S01693,C0254,2024-09-24,Referral,Brand Awareness,cpc,google
+S01694,C0143,2024-10-29,Email,Holiday Deals,email,google
+S01695,C0201,2024-09-13,Social,Summer Promo,paid,google
+S01696,C0378,2024-09-15,Email,Summer Promo,cpc,facebook
+S01697,C0085,2024-09-22,Social,Summer Promo,organic,google
+S01698,C0246,2024-09-28,Organic Search,Promo Blast,email,facebook
+S01699,C0056,2024-10-01,Paid Search,Promo Blast,organic,mailchimp
+S01700,C0267,2024-10-21,Paid Search,Summer Promo,paid,referralpartner.com
+S01701,C0225,2024-10-19,Organic Search,Holiday Deals,paid,google
+S01702,C0044,2024-09-04,Organic Search,Newsletter_Sept,email,bing
+S01703,C0034,2024-10-21,Paid Search,Brand Awareness,referral,google
+S01704,C0155,2024-10-10,Email,Summer Promo,organic,bing
+S01705,C0029,2024-10-06,Organic Search,Autumn Sale,referral,hubspot
+S01706,C0050,2024-10-10,Email,Retargeting,paid,bing
+S01707,C0320,2024-09-01,Email,Newsletter_Sept,referral,hubspot
+S01708,C0451,2024-10-10,Referral,Summer Promo,email,bing
+S01709,C0481,2024-10-14,Organic Search,Holiday Deals,paid,mailchimp
+S01710,C0301,2024-09-13,Organic Search,Summer Promo,organic,referralpartner.com
+S01711,C0366,2024-09-05,Referral,Retargeting,paid,facebook
+S01712,C0327,2024-10-03,Social,Promo Blast,referral,hubspot
+S01713,C0372,2024-10-10,Email,FB Awareness,cpc,facebook
+S01714,C0409,2024-09-03,Organic Search,FB Awareness,email,referralpartner.com
+S01715,C0224,2024-10-03,Social,Autumn Sale,paid,referralpartner.com
+S01716,C0398,2024-09-10,Paid Search,Holiday Deals,email,referralpartner.com
+S01717,C0176,2024-09-19,Social,Brand Awareness,paid,referralpartner.com
+S01718,C0337,2024-10-14,Paid Search,Brand Awareness,cpc,referralpartner.com
+S01719,C0420,2024-10-24,Referral,Brand Awareness,referral,mailchimp
+S01720,C0101,2024-09-13,Paid Search,Summer Promo,email,facebook
+S01721,C0342,2024-10-01,Email,Promo Blast,paid,referralpartner.com
+S01722,C0494,2024-09-22,Referral,Autumn Sale,referral,mailchimp
+S01723,C0084,2024-09-07,Email,Brand Awareness,referral,facebook
+S01724,C0472,2024-09-01,Paid Search,Retargeting,referral,referralpartner.com
+S01725,C0110,2024-09-16,Email,Promo Blast,referral,facebook
+S01726,C0205,2024-09-12,Organic Search,Promo Blast,organic,google
+S01727,C0184,2024-09-02,Referral,Summer Promo,cpc,mailchimp
+S01728,C0226,2024-09-13,Referral,Promo Blast,organic,google
+S01729,C0102,2024-09-13,Social,FB Awareness,cpc,mailchimp
+S01730,C0369,2024-09-12,Social,Retargeting,cpc,facebook
+S01731,C0012,2024-09-12,Social,Summer Promo,organic,bing
+S01732,C0071,2024-09-25,Organic Search,Promo Blast,cpc,mailchimp
+S01733,C0234,2024-09-16,Social,Promo Blast,cpc,referralpartner.com
+S01734,C0410,2024-10-10,Email,Summer Promo,organic,facebook
+S01735,C0452,2024-10-30,Paid Search,Retargeting,cpc,referralpartner.com
+S01736,C0194,2024-10-15,Social,Promo Blast,paid,hubspot
+S01737,C0326,2024-09-16,Organic Search,Retargeting,paid,mailchimp
+S01738,C0405,2024-09-10,Social,Retargeting,organic,bing
+S01739,C0408,2024-09-18,Paid Search,Holiday Deals,cpc,bing
+S01740,C0042,2024-10-21,Email,Summer Promo,cpc,referralpartner.com
+S01741,C0199,2024-10-19,Referral,Promo Blast,referral,referralpartner.com
+S01742,C0238,2024-09-12,Social,Promo Blast,paid,bing
+S01743,C0248,2024-10-16,Email,Holiday Deals,email,referralpartner.com
+S01744,C0206,2024-10-11,Referral,Brand Awareness,cpc,facebook
+S01745,C0459,2024-09-13,Email,Retargeting,referral,facebook
+S01746,C0157,2024-09-28,Email,FB Awareness,email,mailchimp
+S01747,C0282,2024-09-06,Paid Search,Summer Promo,email,hubspot
+S01748,C0266,2024-09-23,Paid Search,Brand Awareness,referral,referralpartner.com
+S01749,C0319,2024-09-22,Email,Holiday Deals,referral,hubspot
+S01750,C0210,2024-09-24,Email,Promo Blast,email,hubspot
+S01751,C0013,2024-09-12,Email,Retargeting,email,bing
+S01752,C0039,2024-09-23,Organic Search,Autumn Sale,paid,referralpartner.com
+S01753,C0280,2024-10-12,Organic Search,Autumn Sale,cpc,google
+S01754,C0061,2024-09-05,Social,Brand Awareness,paid,facebook
+S01755,C0171,2024-09-13,Social,Autumn Sale,email,bing
+S01756,C0418,2024-10-20,Social,Retargeting,paid,facebook
+S01757,C0438,2024-10-19,Referral,Autumn Sale,organic,mailchimp
+S01758,C0145,2024-10-23,Social,Newsletter_Sept,referral,referralpartner.com
+S01759,C0388,2024-10-12,Organic Search,Holiday Deals,paid,facebook
+S01760,C0444,2024-09-26,Paid Search,Retargeting,cpc,hubspot
+S01761,C0120,2024-10-04,Referral,Holiday Deals,referral,mailchimp
+S01762,C0406,2024-09-06,Social,Retargeting,referral,bing
+S01763,C0214,2024-09-14,Email,Holiday Deals,paid,google
+S01764,C0192,2024-09-09,Referral,FB Awareness,email,bing
+S01765,C0005,2024-10-02,Social,Promo Blast,cpc,hubspot
+S01766,C0218,2024-10-14,Email,Autumn Sale,email,referralpartner.com
+S01767,C0012,2024-10-07,Organic Search,FB Awareness,cpc,mailchimp
+S01768,C0291,2024-10-11,Referral,Newsletter_Sept,referral,facebook
+S01769,C0486,2024-09-26,Organic Search,Newsletter_Sept,cpc,hubspot
+S01770,C0056,2024-09-22,Referral,Holiday Deals,email,google
+S01771,C0088,2024-09-07,Referral,FB Awareness,organic,bing
+S01772,C0309,2024-10-02,Organic Search,FB Awareness,cpc,google
+S01773,C0467,2024-09-25,Social,Retargeting,cpc,mailchimp
+S01774,C0338,2024-10-04,Organic Search,Holiday Deals,organic,mailchimp
+S01775,C0266,2024-09-01,Paid Search,Promo Blast,referral,hubspot
+S01776,C0081,2024-09-08,Paid Search,Newsletter_Sept,referral,bing
+S01777,C0036,2024-09-25,Paid Search,FB Awareness,cpc,mailchimp
+S01778,C0222,2024-10-23,Email,FB Awareness,paid,referralpartner.com
+S01779,C0481,2024-09-20,Referral,Retargeting,paid,bing
+S01780,C0351,2024-09-30,Social,Retargeting,organic,facebook
+S01781,C0229,2024-09-05,Email,Retargeting,paid,mailchimp
+S01782,C0467,2024-10-07,Email,Holiday Deals,referral,referralpartner.com
+S01783,C0021,2024-10-18,Organic Search,Autumn Sale,referral,mailchimp
+S01784,C0359,2024-10-24,Social,Newsletter_Sept,paid,facebook
+S01785,C0213,2024-09-16,Paid Search,Newsletter_Sept,referral,hubspot
+S01786,C0467,2024-10-13,Paid Search,Summer Promo,referral,bing
+S01787,C0485,2024-09-03,Paid Search,FB Awareness,email,bing
+S01788,C0276,2024-09-19,Organic Search,Retargeting,referral,hubspot
+S01789,C0391,2024-10-06,Organic Search,Promo Blast,organic,google
+S01790,C0259,2024-10-20,Social,Newsletter_Sept,referral,facebook
+S01791,C0130,2024-09-14,Referral,Brand Awareness,referral,google
+S01792,C0038,2024-10-11,Email,Newsletter_Sept,email,bing
+S01793,C0205,2024-10-25,Paid Search,Newsletter_Sept,organic,google
+S01794,C0129,2024-09-08,Paid Search,Promo Blast,referral,hubspot
+S01795,C0237,2024-09-05,Organic Search,Retargeting,referral,facebook
+S01796,C0242,2024-10-23,Social,FB Awareness,cpc,google
+S01797,C0311,2024-09-07,Paid Search,Autumn Sale,organic,referralpartner.com
+S01798,C0380,2024-09-26,Paid Search,Summer Promo,organic,bing
+S01799,C0140,2024-09-10,Email,Promo Blast,cpc,facebook
+S01800,C0366,2024-09-03,Referral,Retargeting,referral,bing
+S01801,C0025,2024-10-24,Referral,Summer Promo,referral,bing
+S01802,C0158,2024-09-29,Organic Search,Brand Awareness,organic,hubspot
+S01803,C0393,2024-09-13,Paid Search,Promo Blast,cpc,facebook
+S01804,C0047,2024-09-02,Email,Brand Awareness,organic,mailchimp
+S01805,C0421,2024-09-13,Organic Search,Retargeting,organic,bing
+S01806,C0086,2024-10-17,Paid Search,Brand Awareness,referral,referralpartner.com
+S01807,C0056,2024-10-23,Social,Promo Blast,paid,bing
+S01808,C0098,2024-10-10,Paid Search,Newsletter_Sept,referral,google
+S01809,C0119,2024-09-14,Organic Search,Promo Blast,email,facebook
+S01810,C0008,2024-09-26,Social,Brand Awareness,referral,facebook
+S01811,C0235,2024-09-15,Organic Search,Autumn Sale,paid,mailchimp
+S01812,C0023,2024-09-05,Paid Search,Newsletter_Sept,email,referralpartner.com
+S01813,C0256,2024-09-07,Referral,FB Awareness,email,google
+S01814,C0308,2024-09-21,Email,FB Awareness,email,facebook
+S01815,C0326,2024-10-19,Social,Holiday Deals,organic,mailchimp
+S01816,C0010,2024-10-09,Referral,Holiday Deals,referral,referralpartner.com
+S01817,C0328,2024-10-18,Paid Search,Brand Awareness,cpc,google
+S01818,C0316,2024-10-19,Organic Search,Autumn Sale,cpc,bing
+S01819,C0220,2024-10-19,Paid Search,Summer Promo,organic,facebook
+S01820,C0192,2024-10-02,Social,Retargeting,cpc,hubspot
+S01821,C0105,2024-10-12,Organic Search,Retargeting,paid,hubspot
+S01822,C0379,2024-10-27,Social,FB Awareness,email,mailchimp
+S01823,C0330,2024-10-21,Organic Search,Newsletter_Sept,email,google
+S01824,C0118,2024-10-25,Social,Promo Blast,cpc,facebook
+S01825,C0277,2024-09-04,Paid Search,Retargeting,paid,hubspot
+S01826,C0267,2024-09-21,Paid Search,Holiday Deals,organic,google
+S01827,C0446,2024-10-02,Organic Search,Retargeting,organic,bing
+S01828,C0073,2024-10-31,Paid Search,FB Awareness,organic,facebook
+S01829,C0304,2024-10-06,Paid Search,Retargeting,paid,google
+S01830,C0219,2024-10-17,Email,Autumn Sale,cpc,bing
+S01831,C0102,2024-09-16,Email,FB Awareness,paid,facebook
+S01832,C0156,2024-09-19,Referral,Holiday Deals,cpc,mailchimp
+S01833,C0442,2024-10-21,Email,Summer Promo,email,hubspot
+S01834,C0194,2024-09-11,Email,Holiday Deals,referral,referralpartner.com
+S01835,C0313,2024-10-18,Email,FB Awareness,referral,google
+S01836,C0391,2024-09-25,Email,Summer Promo,email,referralpartner.com
+S01837,C0276,2024-09-10,Referral,FB Awareness,email,hubspot
+S01838,C0238,2024-09-20,Email,Autumn Sale,referral,referralpartner.com
+S01839,C0311,2024-10-01,Organic Search,Promo Blast,cpc,bing
+S01840,C0241,2024-09-13,Paid Search,Retargeting,organic,google
+S01841,C0442,2024-10-03,Social,Holiday Deals,referral,hubspot
+S01842,C0482,2024-09-26,Social,Newsletter_Sept,referral,mailchimp
+S01843,C0329,2024-10-08,Organic Search,Newsletter_Sept,organic,google
+S01844,C0198,2024-10-30,Referral,FB Awareness,cpc,hubspot
+S01845,C0491,2024-09-17,Social,Holiday Deals,email,bing
+S01846,C0030,2024-10-12,Email,Newsletter_Sept,cpc,facebook
+S01847,C0245,2024-09-03,Social,Brand Awareness,cpc,mailchimp
+S01848,C0310,2024-09-30,Paid Search,Autumn Sale,cpc,referralpartner.com
+S01849,C0297,2024-10-31,Paid Search,Brand Awareness,organic,google
+S01850,C0330,2024-10-16,Email,Newsletter_Sept,paid,google
+S01851,C0266,2024-10-29,Paid Search,Newsletter_Sept,cpc,hubspot
+S01852,C0130,2024-10-15,Social,Newsletter_Sept,paid,mailchimp
+S01853,C0376,2024-09-27,Organic Search,Summer Promo,paid,mailchimp
+S01854,C0417,2024-09-10,Social,Retargeting,referral,bing
+S01855,C0158,2024-09-01,Paid Search,Holiday Deals,organic,google
+S01856,C0036,2024-10-20,Email,Newsletter_Sept,email,bing
+S01857,C0221,2024-09-11,Paid Search,Promo Blast,cpc,bing
+S01858,C0069,2024-09-13,Email,FB Awareness,paid,google
+S01859,C0231,2024-10-07,Paid Search,FB Awareness,cpc,google
+S01860,C0384,2024-09-12,Paid Search,Autumn Sale,referral,hubspot
+S01861,C0321,2024-10-29,Referral,Summer Promo,cpc,google
+S01862,C0151,2024-09-06,Email,Summer Promo,email,google
+S01863,C0176,2024-09-02,Referral,Retargeting,referral,hubspot
+S01864,C0345,2024-10-19,Organic Search,Brand Awareness,organic,mailchimp
+S01865,C0385,2024-09-01,Referral,Brand Awareness,organic,facebook
+S01866,C0268,2024-10-21,Organic Search,Newsletter_Sept,paid,referralpartner.com
+S01867,C0493,2024-10-19,Social,Holiday Deals,referral,mailchimp
+S01868,C0310,2024-09-28,Social,Promo Blast,email,mailchimp
+S01869,C0419,2024-09-16,Social,Newsletter_Sept,referral,referralpartner.com
+S01870,C0030,2024-09-23,Social,Summer Promo,organic,hubspot
+S01871,C0446,2024-10-15,Email,FB Awareness,organic,referralpartner.com
+S01872,C0063,2024-10-26,Referral,Autumn Sale,cpc,mailchimp
+S01873,C0232,2024-10-10,Email,Newsletter_Sept,cpc,google
+S01874,C0327,2024-10-31,Social,Brand Awareness,email,google
+S01875,C0497,2024-10-22,Social,Holiday Deals,cpc,referralpartner.com
+S01876,C0249,2024-09-26,Referral,Summer Promo,email,hubspot
+S01877,C0481,2024-10-30,Email,Summer Promo,referral,mailchimp
+S01878,C0311,2024-09-13,Paid Search,Brand Awareness,cpc,hubspot
+S01879,C0408,2024-09-06,Social,Holiday Deals,cpc,hubspot
+S01880,C0489,2024-09-08,Email,Retargeting,cpc,facebook
+S01881,C0088,2024-10-19,Organic Search,Summer Promo,referral,bing
+S01882,C0015,2024-09-11,Social,Newsletter_Sept,email,facebook
+S01883,C0369,2024-09-17,Email,Summer Promo,cpc,referralpartner.com
+S01884,C0325,2024-10-17,Email,Summer Promo,email,facebook
+S01885,C0478,2024-10-07,Referral,Summer Promo,email,hubspot
+S01886,C0467,2024-10-16,Email,Newsletter_Sept,cpc,facebook
+S01887,C0133,2024-09-08,Social,Summer Promo,organic,google
+S01888,C0175,2024-10-18,Referral,Retargeting,organic,referralpartner.com
+S01889,C0189,2024-09-09,Social,Newsletter_Sept,paid,bing
+S01890,C0001,2024-09-20,Organic Search,Retargeting,referral,hubspot
+S01891,C0164,2024-10-20,Social,FB Awareness,paid,bing
+S01892,C0309,2024-10-08,Paid Search,Summer Promo,referral,google
+S01893,C0276,2024-10-25,Email,Promo Blast,cpc,mailchimp
+S01894,C0429,2024-09-15,Email,Holiday Deals,cpc,referralpartner.com
+S01895,C0146,2024-09-10,Organic Search,Promo Blast,email,referralpartner.com
+S01896,C0353,2024-09-08,Social,Holiday Deals,cpc,hubspot
+S01897,C0150,2024-10-16,Email,Brand Awareness,email,facebook
+S01898,C0424,2024-10-16,Paid Search,Retargeting,organic,facebook
+S01899,C0439,2024-10-02,Email,Autumn Sale,cpc,google
+S01900,C0281,2024-09-26,Social,Newsletter_Sept,referral,mailchimp
+S01901,C0388,2024-09-26,Email,Summer Promo,paid,bing
+S01902,C0145,2024-09-19,Paid Search,Newsletter_Sept,organic,facebook
+S01903,C0166,2024-10-19,Referral,Brand Awareness,email,hubspot
+S01904,C0336,2024-09-11,Referral,FB Awareness,referral,bing
+S01905,C0248,2024-09-19,Paid Search,Retargeting,cpc,bing
+S01906,C0101,2024-10-18,Organic Search,Promo Blast,paid,google
+S01907,C0348,2024-10-21,Paid Search,Newsletter_Sept,referral,bing
+S01908,C0431,2024-09-11,Organic Search,Summer Promo,email,hubspot
+S01909,C0092,2024-10-31,Organic Search,Summer Promo,paid,bing
+S01910,C0174,2024-10-08,Email,FB Awareness,referral,facebook
+S01911,C0018,2024-09-08,Paid Search,Newsletter_Sept,referral,mailchimp
+S01912,C0353,2024-10-09,Paid Search,Newsletter_Sept,organic,hubspot
+S01913,C0443,2024-10-23,Email,Autumn Sale,referral,mailchimp
+S01914,C0006,2024-09-08,Organic Search,Summer Promo,organic,hubspot
+S01915,C0329,2024-10-13,Referral,Retargeting,organic,referralpartner.com
+S01916,C0294,2024-10-07,Email,Autumn Sale,organic,referralpartner.com
+S01917,C0093,2024-09-25,Email,Newsletter_Sept,email,referralpartner.com
+S01918,C0065,2024-09-07,Social,Summer Promo,paid,facebook
+S01919,C0208,2024-10-23,Organic Search,Newsletter_Sept,paid,referralpartner.com
+S01920,C0402,2024-10-22,Referral,Holiday Deals,organic,referralpartner.com
+S01921,C0429,2024-10-08,Referral,Summer Promo,cpc,bing
+S01922,C0460,2024-09-08,Paid Search,FB Awareness,organic,referralpartner.com
+S01923,C0229,2024-10-22,Social,Summer Promo,organic,facebook
+S01924,C0295,2024-09-14,Paid Search,Summer Promo,paid,mailchimp
+S01925,C0436,2024-10-19,Organic Search,Summer Promo,organic,referralpartner.com
+S01926,C0153,2024-09-24,Referral,FB Awareness,referral,bing
+S01927,C0001,2024-09-16,Social,Brand Awareness,paid,mailchimp
+S01928,C0338,2024-10-05,Email,FB Awareness,paid,hubspot
+S01929,C0356,2024-09-21,Referral,Promo Blast,paid,referralpartner.com
+S01930,C0262,2024-09-14,Organic Search,Brand Awareness,cpc,google
+S01931,C0097,2024-09-10,Social,Retargeting,cpc,referralpartner.com
+S01932,C0283,2024-09-14,Referral,Promo Blast,email,facebook
+S01933,C0374,2024-10-10,Email,Summer Promo,paid,mailchimp
+S01934,C0134,2024-09-25,Paid Search,Newsletter_Sept,referral,google
+S01935,C0484,2024-09-17,Email,FB Awareness,paid,facebook
+S01936,C0037,2024-10-11,Social,Retargeting,email,referralpartner.com
+S01937,C0337,2024-10-12,Referral,FB Awareness,referral,facebook
+S01938,C0162,2024-10-21,Email,Newsletter_Sept,organic,referralpartner.com
+S01939,C0127,2024-09-05,Social,Summer Promo,paid,google
+S01940,C0351,2024-10-06,Email,Summer Promo,email,bing
+S01941,C0046,2024-09-24,Social,Autumn Sale,cpc,facebook
+S01942,C0141,2024-09-01,Organic Search,Newsletter_Sept,cpc,hubspot
+S01943,C0488,2024-09-07,Organic Search,FB Awareness,paid,bing
+S01944,C0449,2024-09-20,Referral,Holiday Deals,organic,referralpartner.com
+S01945,C0179,2024-10-15,Referral,Autumn Sale,paid,mailchimp
+S01946,C0312,2024-09-07,Organic Search,FB Awareness,email,hubspot
+S01947,C0093,2024-09-23,Referral,Newsletter_Sept,referral,referralpartner.com
+S01948,C0066,2024-09-17,Organic Search,FB Awareness,cpc,facebook
+S01949,C0194,2024-10-07,Social,Brand Awareness,email,bing
+S01950,C0399,2024-09-16,Referral,Newsletter_Sept,referral,facebook
+S01951,C0225,2024-09-23,Email,Autumn Sale,email,hubspot
+S01952,C0267,2024-10-31,Paid Search,Autumn Sale,organic,mailchimp
+S01953,C0209,2024-10-20,Social,Summer Promo,organic,google
+S01954,C0374,2024-09-16,Organic Search,FB Awareness,paid,google
+S01955,C0044,2024-10-18,Social,Holiday Deals,organic,hubspot
+S01956,C0347,2024-10-03,Paid Search,Holiday Deals,referral,referralpartner.com
+S01957,C0351,2024-10-14,Referral,Summer Promo,referral,google
+S01958,C0316,2024-09-13,Organic Search,Newsletter_Sept,paid,bing
+S01959,C0177,2024-09-16,Referral,Brand Awareness,paid,hubspot
+S01960,C0494,2024-09-11,Referral,Retargeting,cpc,google
+S01961,C0188,2024-10-24,Paid Search,Promo Blast,organic,hubspot
+S01962,C0254,2024-09-25,Paid Search,Promo Blast,organic,mailchimp
+S01963,C0468,2024-10-14,Paid Search,Summer Promo,email,mailchimp
+S01964,C0248,2024-09-19,Social,Retargeting,organic,bing
+S01965,C0324,2024-10-07,Email,Retargeting,email,bing
+S01966,C0264,2024-10-23,Organic Search,Holiday Deals,paid,hubspot
+S01967,C0030,2024-09-23,Organic Search,Holiday Deals,email,mailchimp
+S01968,C0182,2024-09-07,Organic Search,Promo Blast,cpc,hubspot
+S01969,C0182,2024-09-01,Organic Search,Newsletter_Sept,referral,facebook
+S01970,C0044,2024-10-04,Referral,FB Awareness,referral,google
+S01971,C0468,2024-10-02,Organic Search,FB Awareness,email,facebook
+S01972,C0241,2024-09-26,Social,Autumn Sale,email,hubspot
+S01973,C0457,2024-09-12,Referral,Autumn Sale,organic,hubspot
+S01974,C0337,2024-10-24,Email,FB Awareness,cpc,mailchimp
+S01975,C0383,2024-09-28,Organic Search,Promo Blast,cpc,google
+S01976,C0098,2024-09-19,Organic Search,FB Awareness,referral,hubspot
+S01977,C0381,2024-09-22,Organic Search,FB Awareness,cpc,hubspot
+S01978,C0492,2024-10-13,Social,Summer Promo,referral,hubspot
+S01979,C0282,2024-10-02,Paid Search,Promo Blast,referral,referralpartner.com
+S01980,C0372,2024-10-30,Email,FB Awareness,organic,google
+S01981,C0406,2024-09-02,Paid Search,FB Awareness,email,referralpartner.com
+S01982,C0007,2024-10-20,Paid Search,Brand Awareness,email,hubspot
+S01983,C0500,2024-10-09,Organic Search,Newsletter_Sept,referral,mailchimp
+S01984,C0145,2024-10-02,Organic Search,Newsletter_Sept,cpc,referralpartner.com
+S01985,C0079,2024-10-17,Referral,FB Awareness,cpc,mailchimp
+S01986,C0393,2024-09-08,Social,Retargeting,referral,facebook
+S01987,C0243,2024-10-16,Organic Search,FB Awareness,cpc,referralpartner.com
+S01988,C0323,2024-10-11,Paid Search,Retargeting,organic,facebook
+S01989,C0206,2024-09-03,Social,Retargeting,cpc,hubspot
+S01990,C0010,2024-10-10,Paid Search,Summer Promo,organic,hubspot
+S01991,C0209,2024-10-04,Social,Retargeting,cpc,mailchimp
+S01992,C0219,2024-10-01,Organic Search,Newsletter_Sept,organic,mailchimp
+S01993,C0057,2024-09-18,Social,Autumn Sale,email,bing
+S01994,C0215,2024-09-16,Social,Brand Awareness,cpc,google
+S01995,C0001,2024-09-04,Social,Retargeting,email,hubspot
+S01996,C0144,2024-10-29,Referral,Summer Promo,referral,facebook
+S01997,C0130,2024-10-31,Email,Promo Blast,email,mailchimp
+S01998,C0058,2024-09-07,Organic Search,FB Awareness,email,mailchimp
+S01999,C0380,2024-10-22,Social,Promo Blast,cpc,bing
+S02000,C0142,2024-09-14,Referral,Newsletter_Sept,organic,google
